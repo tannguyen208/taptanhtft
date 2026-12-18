@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.netlify/
+.claude/
+tools/raw/
+tools/cache/
+.env
+.env.*
+*.log

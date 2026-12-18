@@ -1,0 +1,1082 @@
+tiers: @table(3) tier,color,note
+S,"#e8603c","Mạnh nhất, ưu tiên khi không bị tranh"
+A,"#f0b429","Ổn định, dễ top 4"
+B,"#7cc36a",Tình huống hoặc cần điểm vào
+cost_colors: @table(6) cost,color
+1,"#9aa0a8"
+2,"#22b35e"
+3,"#2f86e0"
+4,"#b45ae6"
+5,"#f0b429"
+7,"#ff6a3d"
+name_alias: @table(2) name,champ
+Nunu,nunuwillump
+Akali,akalikda
+cost_override: @list(0)
+comps: @table(27) id,name,tier,easy,new=false,style,when
+bodyguard6jax,Bodyguard 6 Jax,S,false,Reroll cấp 6,"Bạn ghép đủ 3 món cho Jax (Ý Chí Titan, Huyết Kiếm, Ngọn Giáo Shojin) trước giai đoạn 3, hoặc có tạo tác Blighting Jewel, Dawncore, Lich Bane."
+slayerviego,Slayer Viego,S,true,Reroll,Bạn có Viego sớm và đang chuỗi thắng.
+annieashereroll,Annie Ashe Reroll,S,true,Reroll cấp 6,Bạn có tướng Beach Pop sớm và đồ xạ thủ cho Ashe.
+dravenkaisareroll,Draven Kai'Sa Reroll,A,false,Reroll cấp 7,Bạn có đồ tốc đánh cho Kai'Sa như Cuồng Đao Guinsoo.
+juggernautvayne,Juggernaut Vayne,A,false,Lên cấp 8,"Bạn có đồ tốc đánh cho Vayne (Cuồng Đao Guinsoo, Kraken's Fury) và vài tướng Dũng Sĩ sớm như Zac, Yorick, Olaf."
+swiftstrikerkayle,Swiftstriker Kayle,A,false,"Lên cấp 8, roll mạnh","Bạn có Cuồng Đao Guinsoo kèm đồ phép, hoặc các đội carry dùng Guinsoo khác đang bị tranh."
+ahrialune,Ahri Alune,A,false,"Lên cấp 8, roll mạnh",Bạn có đồ phép cho pháp sư như Ngọn Giáo Shojin hoặc Găng Bảo Thạch.
+classicaljhin,Classical Jhin,A,true,"Lên cấp 8, roll mạnh","Bạn đã ghép sẵn Vô Cực Kiếm, Cung Xanh, Kiếm Tử Thần nhưng không có Guinsoo, hoặc đang đi hệ Classical."
+rockaurora,Rock Aurora,B,false,Lên cấp 8,"Bạn có đồ phép cho carry như Găng Bảo Thạch, Ngọn Giáo Shojin, Trượng Hư Vô, hoặc sảnh có nhiều đội dựa vào một tuyến đầu rất trâu."
+qiyanaevelynn,Qiyana Evelynn,B,false,Reroll cấp 6,"Bạn ghép được cả Bàn Tay Công Lý và Áo Choàng Bóng Tối cho Qiyana trong giai đoạn 3, hoặc có tổ hợp như Silvermere Dawn với Bùa Xanh."
+trickshotvayne,Trickshot Vayne,B,false,Lên cấp 8,"Bạn có đồ cho Vayne nhưng Zac hoặc Graves đang bị tranh, và có sẵn Draven hoặc Gnar."
+jazzjinx,Jazz Jinx,B,false,"Lên cấp 8, roll mạnh","Bạn có Cuồng Đao Guinsoo, hoặc lấy được nhiều lõi trang bị."
+prodigyreroll,Prodigy Reroll,B,true,Reroll cấp 7,"Bạn có Malzahar và đồ phép ở 2-1, hoặc có Ấn Prodigy."
+hyperpopreroll,Hyperpop Reroll,B,true,Reroll cấp 5–6,"Chỉ chơi khi có Ziggs 2 sao trước 2-1, nhất là khi kèm lõi buộc reroll như NO SCOUT NO PIVOT."
+swiftstrikerrenekton,Swiftstriker Renekton,B,true,Reroll cấp 6,"Đầu trận ra nhiều Renekton, Ashe hoặc Jax cùng mảnh đồ vật lý (Kiếm B.F., Găng Đấu Tập)."
+pentakillkayle,Pentakill Kayle,B,true,Lên cấp 8,"Có Ấn Pentakill hoặc lõi Pentakill, hoặc có Kayle với đồ phép trong khi đội Swiftstriker Kayle đang bị tranh."
+ionicsparkjinx,Ionic Spark Jinx,B,true,Lên cấp 9,"Ít người chơi Jinx, bạn có Cuồng Đao Guinsoo hoặc Vô Cực Kiếm và đủ máu để lên cấp 9."
+swiftstrikerbard,Swiftstriker Bard,B,false,Reroll cấp 7,"Có nhiều Bard và Amumu đầu trận, cùng mảnh đồ phép (Gậy Quá Khổ, Nước Mắt)."
+heavenscalexayah,Heavenscale Xayah,B,false,Lên cấp 8,Có Xayah sớm cùng đồ vật lý chí mạng và chịu giữ Xayah trên sân suốt trận để mở các tướng Cổ Phong.
+kdaneekoreroll,K/DA Neeko Reroll,A,true,Reroll cấp 5–6,"Đầu trận ra nhiều Neeko, Lillia hoặc Seraphine, hoặc bạn có Ấn K/DA."
+zerifast9,Zeri Cấp 9,A,false,Lên cấp 9,"Máu còn khá, kinh tế tốt và có đồ vật lý chí mạng (Vô Cực Kiếm, Cung Xanh) từ sớm."
+jazzyuumi,Jazz Yuumi,B,true,Lên cấp 8,"Có Yuumi hoặc đồ phép (Trượng Hư Vô, Quỷ Thư Morello) cùng nhiều mảnh đồ đỡ đòn."
+nidalee9,Nidalee Biên Đạo Cấp 9,A,false,Lên cấp 9,"Đang chơi Ahri Alune mà kinh tế tốt, có đồ phép thứ hai để chuyển sang Nidalee."
+vimundo9,Vi Mundo Cấp 9,A,false,Lên cấp 9,"Có đồ hút máu và chống chịu (Áo Choàng Bóng Tối, Huyết Kiếm, Móng Vuốt Sterak) cùng tuyến trước Vệ Sĩ."
+sona10,Sona Cấp 10,B,false,Lên cấp 10,"Máu cao, lãi đều và nhóm Collab của ván có nhiều tướng đỡ đòn bạn đang giữ."
+truedamageakali,True Damage Akali,B,false,Lên cấp 9,"Đầu trận ra nhiều Kennen, Qiyana, Ekko hoặc Senna và chưa đi K/DA."
+baronnashor,Baron Nashor,B,false,Lên cấp 9,Cửa hàng ra nhạc cụ sớm và bạn có đồ phép cho Malzahar.
+comp_units: @table(224) comp,champ,carry
+bodyguard6jax,Jax,true
+bodyguard6jax,Seraphine,false
+bodyguard6jax,Nasus,false
+bodyguard6jax,Kennen,false
+bodyguard6jax,Lillia,false
+bodyguard6jax,K'Sante,false
+bodyguard6jax,Vi,false
+bodyguard6jax,Leona,false
+slayerviego,Viego,true
+slayerviego,Briar,false
+slayerviego,Amumu,false
+slayerviego,Yone,false
+slayerviego,Kayn,false
+slayerviego,Camille,false
+slayerviego,Yasuo,false
+annieashereroll,Ashe,true
+annieashereroll,Lulu,false
+annieashereroll,Annie,false
+annieashereroll,Zac,false
+annieashereroll,Yorick,false
+annieashereroll,Syndra,false
+annieashereroll,Ziggs,false
+annieashereroll,Taric,false
+dravenkaisareroll,Draven,true
+dravenkaisareroll,Kai'Sa,true
+dravenkaisareroll,Braum,false
+dravenkaisareroll,Yorick,false
+dravenkaisareroll,Gragas,false
+dravenkaisareroll,Gnar,false
+dravenkaisareroll,Olaf,false
+juggernautvayne,Vayne,true
+juggernautvayne,Zac,false
+juggernautvayne,Graves,false
+juggernautvayne,Pyke,false
+juggernautvayne,Twisted Fate,false
+juggernautvayne,Yorick,false
+juggernautvayne,Gnar,false
+juggernautvayne,Olaf,false
+juggernautvayne,Taric,false
+swiftstrikerkayle,Kayle,true
+swiftstrikerkayle,Yorick,false
+swiftstrikerkayle,Mel,false
+swiftstrikerkayle,Locke,false
+swiftstrikerkayle,Galio,false
+swiftstrikerkayle,Swain,false
+swiftstrikerkayle,Bard,false
+swiftstrikerkayle,Olaf,false
+ahrialune,Ahri,true
+ahrialune,Garen,false
+ahrialune,Alune,false
+ahrialune,Leona,false
+ahrialune,Yone,false
+ahrialune,K'Sante,false
+ahrialune,Viego,false
+ahrialune,Malzahar,false
+classicaljhin,Jhin,true
+classicaljhin,Vladimir,false
+classicaljhin,Thresh,false
+classicaljhin,Mel,false
+classicaljhin,Galio,false
+classicaljhin,K'Sante,false
+classicaljhin,Lucian,false
+classicaljhin,Nasus,false
+rockaurora,Aurora,true
+rockaurora,Locke,false
+rockaurora,Alistar,false
+rockaurora,Pyke,false
+rockaurora,Mel,false
+rockaurora,Bard,false
+rockaurora,Swain,false
+rockaurora,Galio,false
+qiyanaevelynn,Qiyana,true
+qiyanaevelynn,Evelynn,false
+qiyanaevelynn,Ekko,false
+qiyanaevelynn,Gragas,false
+qiyanaevelynn,Pyke,false
+qiyanaevelynn,Leona,false
+qiyanaevelynn,Aurora,false
+qiyanaevelynn,Graves,false
+qiyanaevelynn,Kennen,false
+trickshotvayne,Vayne,true
+trickshotvayne,Zac,false
+trickshotvayne,Yorick,false
+trickshotvayne,Twisted Fate,false
+trickshotvayne,Pyke,false
+trickshotvayne,Braum,false
+trickshotvayne,Draven,false
+trickshotvayne,Gnar,false
+trickshotvayne,Olaf,false
+jazzjinx,Jinx,true
+jazzjinx,Mel,false
+jazzjinx,Shyvana,false
+jazzjinx,Yuumi,false
+jazzjinx,Galio,false
+jazzjinx,Braum,false
+jazzjinx,Annie,false
+jazzjinx,Lucian,false
+prodigyreroll,Malzahar,true
+prodigyreroll,Alune,false
+prodigyreroll,Ekko,false
+prodigyreroll,Braum,false
+prodigyreroll,Leona,false
+prodigyreroll,Lux,false
+prodigyreroll,Neeko,false
+hyperpopreroll,Ziggs,true
+hyperpopreroll,Seraphine,false
+hyperpopreroll,Kobuko,false
+hyperpopreroll,Lulu,false
+hyperpopreroll,Tristana,false
+hyperpopreroll,Teemo,false
+hyperpopreroll,Swain,false
+hyperpopreroll,Garen,false
+swiftstrikerrenekton,Renekton,true
+swiftstrikerrenekton,Ashe,true
+swiftstrikerrenekton,K'Sante,false
+swiftstrikerrenekton,Bard,false
+swiftstrikerrenekton,Vi,false
+swiftstrikerrenekton,Zac,false
+swiftstrikerrenekton,Galio,false
+swiftstrikerrenekton,Jax,false
+pentakillkayle,Kayle,true
+pentakillkayle,Mordekaiser,true
+pentakillkayle,Yorick,false
+pentakillkayle,Locke,false
+pentakillkayle,Swain,false
+pentakillkayle,Viego,false
+pentakillkayle,Karthus,false
+pentakillkayle,Gnar,false
+pentakillkayle,Olaf,false
+ionicsparkjinx,Jinx,true
+ionicsparkjinx,Shyvana,false
+ionicsparkjinx,Gwen,true
+ionicsparkjinx,Aurora,false
+ionicsparkjinx,Miss Fortune,false
+ionicsparkjinx,Leona,false
+ionicsparkjinx,Tibbers,false
+ionicsparkjinx,Annie,false
+ionicsparkjinx,Elise,false
+swiftstrikerbard,Bard,true
+swiftstrikerbard,Amumu,false
+swiftstrikerbard,Jax,false
+swiftstrikerbard,Galio,false
+swiftstrikerbard,K'Sante,false
+swiftstrikerbard,Swain,false
+swiftstrikerbard,Mel,true
+swiftstrikerbard,Lucian,false
+heavenscalexayah,Xayah,true
+heavenscalexayah,Wukong,false
+heavenscalexayah,Lee Sin,false
+heavenscalexayah,Janna,false
+heavenscalexayah,K'Sante,false
+heavenscalexayah,Alune,false
+heavenscalexayah,Jinx,false
+heavenscalexayah,Leona,false
+kdaneekoreroll,Neeko,true
+kdaneekoreroll,Seraphine,true
+kdaneekoreroll,Lillia,false
+kdaneekoreroll,Gragas,false
+kdaneekoreroll,Evelynn,false
+kdaneekoreroll,Ekko,false
+kdaneekoreroll,Akali,false
+kdaneekoreroll,Leona,false
+zerifast9,Zeri,true
+zerifast9,Smeech,true
+zerifast9,Rell,false
+zerifast9,Galio,false
+zerifast9,Bard,false
+zerifast9,Leona,false
+zerifast9,K'Sante,false
+zerifast9,Nunu & Willump,false
+zerifast9,Rakan,false
+jazzyuumi,Yuumi,true
+jazzyuumi,Ahri,true
+jazzyuumi,Illaoi,false
+jazzyuumi,Lucian,false
+jazzyuumi,Garen,false
+jazzyuumi,Galio,false
+jazzyuumi,K'Sante,false
+jazzyuumi,Leona,false
+nidalee9,Nidalee,true
+nidalee9,Ahri,false
+nidalee9,Garen,false
+nidalee9,Leona,false
+nidalee9,K'Sante,false
+nidalee9,Alune,false
+nidalee9,Malzahar,false
+nidalee9,Dr. Mundo,false
+nidalee9,Yone,false
+vimundo9,Vi,true
+vimundo9,Dr. Mundo,false
+vimundo9,Jax,false
+vimundo9,Leona,false
+vimundo9,K'Sante,false
+vimundo9,Nasus,false
+vimundo9,Nunu & Willump,false
+vimundo9,Rell,false
+vimundo9,Zeri,false
+sona10,Sona,true
+sona10,Smeech,true
+sona10,Rakan,false
+sona10,Galio,false
+sona10,Leona,false
+sona10,K'Sante,false
+sona10,Dr. Mundo,false
+sona10,Rell,false
+sona10,Nunu & Willump,false
+sona10,Mel,false
+truedamageakali,Akali True Damage,true
+truedamageakali,Yasuo,true
+truedamageakali,Ekko,false
+truedamageakali,Senna,false
+truedamageakali,Kennen,false
+truedamageakali,Qiyana,false
+truedamageakali,Yone,false
+truedamageakali,K'Sante,false
+truedamageakali,Miss Fortune,false
+baronnashor,Baron Nashor,true
+baronnashor,Malzahar,true
+baronnashor,Alune,false
+baronnashor,Ekko,false
+baronnashor,Amumu,false
+baronnashor,Leona,false
+baronnashor,K'Sante,false
+baronnashor,Braum,false
+comp_items: @table(238) comp,champ,slot,item
+bodyguard6jax,Jax,1,Bloodthirster
+bodyguard6jax,Jax,2,Spear of Shojin
+bodyguard6jax,Jax,3,Titan's Resolve
+bodyguard6jax,Seraphine,1,Morellonomicon
+bodyguard6jax,Seraphine,2,Spear of Shojin
+bodyguard6jax,Seraphine,3,Void Staff
+bodyguard6jax,Nasus,1,Crownguard
+bodyguard6jax,Nasus,2,Spirit Visage
+bodyguard6jax,Nasus,3,Warmog's Armor
+slayerviego,Viego,1,Edge of Night
+slayerviego,Viego,2,Hand of Justice
+slayerviego,Viego,3,Infinity Edge
+slayerviego,Briar,1,Bloodthirster
+slayerviego,Briar,2,Sterak's Gage
+slayerviego,Briar,3,Titan's Resolve
+slayerviego,Amumu,1,Crownguard
+slayerviego,Amumu,2,Gargoyle Stoneplate
+slayerviego,Amumu,3,Warmog's Armor
+slayerviego,Yone,1,Red Buff
+slayerviego,Yone,2,Last Whisper
+annieashereroll,Ashe,1,Deathblade
+annieashereroll,Ashe,2,Infinity Edge
+annieashereroll,Ashe,3,Last Whisper
+annieashereroll,Lulu,1,Archangel's Staff
+annieashereroll,Lulu,2,Blue Buff
+annieashereroll,Lulu,3,Spear of Shojin
+annieashereroll,Annie,1,Crownguard
+annieashereroll,Annie,2,Gargoyle Stoneplate
+annieashereroll,Annie,3,Gargoyle Stoneplate
+dravenkaisareroll,Kai'Sa,1,Guinsoo's Rageblade
+dravenkaisareroll,Kai'Sa,2,Last Whisper
+dravenkaisareroll,Kai'Sa,3,Red Buff
+dravenkaisareroll,Draven,1,Infinity Edge
+dravenkaisareroll,Draven,2,Spear of Shojin
+dravenkaisareroll,Draven,3,Striker's Flail
+dravenkaisareroll,Braum,1,Gargoyle Stoneplate
+dravenkaisareroll,Braum,2,Spirit Visage
+dravenkaisareroll,Braum,3,Warmog's Armor
+juggernautvayne,Vayne,1,Guinsoo's Rageblade
+juggernautvayne,Vayne,2,Kraken's Fury
+juggernautvayne,Vayne,3,Last Whisper
+juggernautvayne,Zac,1,Gargoyle Stoneplate
+juggernautvayne,Zac,2,Sunfire Cape
+juggernautvayne,Zac,3,Warmog's Armor
+juggernautvayne,Pyke,1,Thief's Gloves
+swiftstrikerkayle,Kayle,1,Guinsoo's Rageblade
+swiftstrikerkayle,Kayle,2,Jeweled Gauntlet
+swiftstrikerkayle,Kayle,3,Striker's Flail
+swiftstrikerkayle,Yorick,1,Gargoyle Stoneplate
+swiftstrikerkayle,Yorick,2,Spirit Visage
+swiftstrikerkayle,Yorick,3,Warmog's Armor
+swiftstrikerkayle,Mel,1,Morellonomicon
+swiftstrikerkayle,Mel,2,Void Staff
+swiftstrikerkayle,Mel,3,Spear of Shojin
+ahrialune,Ahri,1,Jeweled Gauntlet
+ahrialune,Ahri,2,Rabadon's Deathcap
+ahrialune,Ahri,3,Spear of Shojin
+ahrialune,Garen,1,Gargoyle Stoneplate
+ahrialune,Garen,2,Sterak's Gage
+ahrialune,Garen,3,Sterak's Gage
+ahrialune,Alune,1,Morellonomicon
+ahrialune,Alune,2,Spear of Shojin
+ahrialune,Alune,3,Archangel's Staff
+classicaljhin,Jhin,1,Deathblade
+classicaljhin,Jhin,2,Infinity Edge
+classicaljhin,Jhin,3,Last Whisper
+classicaljhin,Vladimir,1,Blue Buff
+classicaljhin,Vladimir,2,Void Staff
+classicaljhin,Vladimir,3,Morellonomicon
+classicaljhin,Thresh,1,Crownguard
+classicaljhin,Thresh,2,Gargoyle Stoneplate
+classicaljhin,Thresh,3,Spirit Visage
+rockaurora,Aurora,1,Jeweled Gauntlet
+rockaurora,Aurora,2,Spear of Shojin
+rockaurora,Aurora,3,Void Staff
+rockaurora,Locke,1,Edge of Night
+rockaurora,Locke,2,Hand of Justice
+rockaurora,Alistar,1,Gargoyle Stoneplate
+rockaurora,Alistar,2,Protector's Vow
+rockaurora,Alistar,3,Warmog's Armor
+rockaurora,Pyke,1,Thief's Gloves
+qiyanaevelynn,Qiyana,1,Deathblade
+qiyanaevelynn,Qiyana,2,Edge of Night
+qiyanaevelynn,Qiyana,3,Hand of Justice
+qiyanaevelynn,Evelynn,1,Jeweled Gauntlet
+qiyanaevelynn,Evelynn,2,Spear of Shojin
+qiyanaevelynn,Evelynn,3,Striker's Flail
+trickshotvayne,Vayne,1,Guinsoo's Rageblade
+trickshotvayne,Vayne,2,Kraken's Fury
+trickshotvayne,Vayne,3,Last Whisper
+trickshotvayne,Braum,1,Gargoyle Stoneplate
+trickshotvayne,Braum,2,Spirit Visage
+trickshotvayne,Braum,3,Warmog's Armor
+trickshotvayne,Pyke,1,Thief's Gloves
+jazzjinx,Jinx,1,Guinsoo's Rageblade
+jazzjinx,Jinx,2,Infinity Edge
+jazzjinx,Jinx,3,Last Whisper
+jazzjinx,Mel,1,Morellonomicon
+jazzjinx,Mel,2,Spear of Shojin
+jazzjinx,Mel,3,Void Staff
+jazzjinx,Shyvana,1,Gargoyle Stoneplate
+jazzjinx,Shyvana,2,Spirit Visage
+jazzjinx,Shyvana,3,Warmog's Armor
+prodigyreroll,Malzahar,1,Jeweled Gauntlet
+prodigyreroll,Malzahar,2,Rabadon's Deathcap
+prodigyreroll,Malzahar,3,Striker's Flail
+prodigyreroll,Alune,1,Spear of Shojin
+prodigyreroll,Alune,2,Morellonomicon
+prodigyreroll,Alune,3,Archangel's Staff
+prodigyreroll,Ekko,1,Crownguard
+prodigyreroll,Ekko,2,Gargoyle Stoneplate
+prodigyreroll,Ekko,3,Spirit Visage
+hyperpopreroll,Ziggs,1,Guinsoo's Rageblade
+hyperpopreroll,Ziggs,2,Jeweled Gauntlet
+hyperpopreroll,Ziggs,3,Striker's Flail
+hyperpopreroll,Seraphine,1,Morellonomicon
+hyperpopreroll,Seraphine,2,Spear of Shojin
+hyperpopreroll,Seraphine,3,Void Staff
+hyperpopreroll,Kobuko,1,Gargoyle Stoneplate
+hyperpopreroll,Kobuko,2,Gargoyle Stoneplate
+hyperpopreroll,Kobuko,3,Spirit Visage
+swiftstrikerrenekton,Renekton,1,Hand of Justice
+swiftstrikerrenekton,Renekton,2,Infinity Edge
+swiftstrikerrenekton,Renekton,3,Sterak's Gage
+swiftstrikerrenekton,Ashe,1,Deathblade
+swiftstrikerrenekton,Ashe,2,Infinity Edge
+swiftstrikerrenekton,Ashe,3,Red Buff
+swiftstrikerrenekton,K'Sante,1,Crownguard
+swiftstrikerrenekton,K'Sante,2,Dragon's Claw
+swiftstrikerrenekton,K'Sante,3,Gargoyle Stoneplate
+swiftstrikerrenekton,Bard,1,Red Buff
+pentakillkayle,Kayle,1,Jeweled Gauntlet
+pentakillkayle,Kayle,2,Red Buff
+pentakillkayle,Kayle,3,Void Staff
+pentakillkayle,Mordekaiser,1,Bloodthirster
+pentakillkayle,Mordekaiser,2,Edge of Night
+pentakillkayle,Mordekaiser,3,Guinsoo's Rageblade
+pentakillkayle,Yorick,1,Gargoyle Stoneplate
+pentakillkayle,Yorick,2,Warmog's Armor
+pentakillkayle,Locke,1,Jeweled Gauntlet
+pentakillkayle,Locke,2,Striker's Flail
+ionicsparkjinx,Jinx,1,Guinsoo's Rageblade
+ionicsparkjinx,Jinx,2,Infinity Edge
+ionicsparkjinx,Jinx,3,Striker's Flail
+ionicsparkjinx,Gwen,1,Hand of Justice
+ionicsparkjinx,Gwen,2,Jeweled Gauntlet
+ionicsparkjinx,Gwen,3,Striker's Flail
+ionicsparkjinx,Shyvana,1,Crownguard
+ionicsparkjinx,Shyvana,2,Gargoyle Stoneplate
+ionicsparkjinx,Shyvana,3,Spirit Visage
+swiftstrikerbard,Bard,1,Hextech Gunblade
+swiftstrikerbard,Bard,2,Void Staff
+swiftstrikerbard,Bard,3,Adaptive Helm
+swiftstrikerbard,Amumu,1,Sunfire Cape
+swiftstrikerbard,Amumu,2,Spirit Visage
+swiftstrikerbard,Amumu,3,Bramble Vest
+swiftstrikerbard,Mel,1,Void Staff
+swiftstrikerbard,Mel,2,Giant Slayer
+heavenscalexayah,Xayah,1,Infinity Edge
+heavenscalexayah,Xayah,2,Last Whisper
+heavenscalexayah,Xayah,3,Deathblade
+heavenscalexayah,Wukong,1,Crownguard
+heavenscalexayah,Wukong,2,Spirit Visage
+heavenscalexayah,Wukong,3,Gargoyle Stoneplate
+heavenscalexayah,Lee Sin,1,Hand of Justice
+heavenscalexayah,Lee Sin,2,Sterak's Gage
+kdaneekoreroll,Neeko,1,Spear of Shojin
+kdaneekoreroll,Neeko,2,Jeweled Gauntlet
+kdaneekoreroll,Neeko,3,Rabadon's Deathcap
+kdaneekoreroll,Seraphine,1,Morellonomicon
+kdaneekoreroll,Seraphine,2,Void Staff
+kdaneekoreroll,Seraphine,3,Spear of Shojin
+kdaneekoreroll,Gragas,1,Gargoyle Stoneplate
+kdaneekoreroll,Gragas,2,Spirit Visage
+kdaneekoreroll,Gragas,3,Warmog's Armor
+zerifast9,Zeri,1,Infinity Edge
+zerifast9,Zeri,2,Last Whisper
+zerifast9,Zeri,3,Spear of Shojin
+zerifast9,Smeech,1,Edge of Night
+zerifast9,Smeech,2,Hand of Justice
+zerifast9,Smeech,3,Sterak's Gage
+zerifast9,Rell,1,Crownguard
+zerifast9,Rell,2,Spirit Visage
+zerifast9,Rell,3,Warmog's Armor
+jazzyuumi,Yuumi,1,Void Staff
+jazzyuumi,Yuumi,2,Morellonomicon
+jazzyuumi,Yuumi,3,Spear of Shojin
+jazzyuumi,Ahri,1,Jeweled Gauntlet
+jazzyuumi,Ahri,2,Spear of Shojin
+jazzyuumi,Ahri,3,Rabadon's Deathcap
+jazzyuumi,Leona,1,Gargoyle Stoneplate
+jazzyuumi,Leona,2,Spirit Visage
+jazzyuumi,Leona,3,Crownguard
+nidalee9,Nidalee,1,Jeweled Gauntlet
+nidalee9,Nidalee,2,Spear of Shojin
+nidalee9,Nidalee,3,Rabadon's Deathcap
+nidalee9,Dr. Mundo,1,Gargoyle Stoneplate
+nidalee9,Dr. Mundo,2,Warmog's Armor
+nidalee9,Dr. Mundo,3,Spirit Visage
+nidalee9,Garen,1,Crownguard
+nidalee9,Garen,2,Dragon's Claw
+nidalee9,Garen,3,Titan's Resolve
+vimundo9,Vi,1,Sterak's Gage
+vimundo9,Vi,2,Bloodthirster
+vimundo9,Vi,3,Titan's Resolve
+vimundo9,Dr. Mundo,1,Gargoyle Stoneplate
+vimundo9,Dr. Mundo,2,Warmog's Armor
+vimundo9,Dr. Mundo,3,Spirit Visage
+vimundo9,Zeri,1,Infinity Edge
+vimundo9,Zeri,2,Last Whisper
+vimundo9,Zeri,3,Spear of Shojin
+sona10,Sona,1,Adaptive Helm
+sona10,Sona,2,Blue Buff
+sona10,Sona,3,Jeweled Gauntlet
+sona10,Smeech,1,Sterak's Gage
+sona10,Smeech,2,Bloodthirster
+sona10,Smeech,3,Edge of Night
+sona10,Rell,1,Gargoyle Stoneplate
+sona10,Rell,2,Spirit Visage
+sona10,Rell,3,Warmog's Armor
+truedamageakali,Akali True Damage,1,Jeweled Gauntlet
+truedamageakali,Akali True Damage,2,Hand of Justice
+truedamageakali,Akali True Damage,3,Edge of Night
+truedamageakali,Yasuo,1,Bloodthirster
+truedamageakali,Yasuo,2,Infinity Edge
+truedamageakali,Yasuo,3,Sterak's Gage
+truedamageakali,K'Sante,1,Gargoyle Stoneplate
+truedamageakali,K'Sante,2,Spirit Visage
+truedamageakali,K'Sante,3,Warmog's Armor
+baronnashor,Baron Nashor,1,Infinity Edge
+baronnashor,Baron Nashor,2,Sterak's Gage
+baronnashor,Baron Nashor,3,Giant Slayer
+baronnashor,Malzahar,1,Jeweled Gauntlet
+baronnashor,Malzahar,2,Spear of Shojin
+baronnashor,Malzahar,3,Morellonomicon
+baronnashor,Leona,1,Gargoyle Stoneplate
+baronnashor,Leona,2,Spirit Visage
+baronnashor,Leona,3,Crownguard
+comp_traits: @table(59) comp,text
+bodyguard6jax,Vệ Sĩ 6
+slayerviego,Đồ Tể 6
+slayerviego,Heartsteel 2
+slayerviego,Emo 1
+annieashereroll,Beach Pop 4
+annieashereroll,Juggernaut 4
+annieashereroll,Tốc Kích 2
+annieashereroll,Hyperpop 2
+annieashereroll,Biên Đạo 2
+annieashereroll,Pháp Sư 2
+qiyanaevelynn,K/DA 8
+qiyanaevelynn,Renegade 5
+qiyanaevelynn,True Damage 3
+qiyanaevelynn,Juggernaut 2
+qiyanaevelynn,Vệ Sĩ 2
+jazzjinx,Ionic Spark 3
+jazzjinx,Jazz 2
+jazzjinx,Hát Chính 2
+jazzjinx,Hitmaker 2
+jazzjinx,Pháp Sư 2
+jazzjinx,Juggernaut 2
+prodigyreroll,Prodigy 5
+prodigyreroll,K/DA 4
+prodigyreroll,Juggernaut 2
+prodigyreroll,Quản Lý 2
+hyperpopreroll,Hyperpop 5
+hyperpopreroll,Pháp Sư 2
+hyperpopreroll,Hát Chính 2
+swiftstrikerrenekton,Tốc Kích 3
+swiftstrikerrenekton,Vệ Sĩ 2
+pentakillkayle,Pentakill 7
+pentakillkayle,Rock 3
+ionicsparkjinx,Ionic Spark 7
+ionicsparkjinx,Vệ Sĩ 2
+swiftstrikerbard,Jazz 3
+swiftstrikerbard,Pháp Sư 2
+heavenscalexayah,Cổ Phong 4
+heavenscalexayah,Hitmaker 2
+kdaneekoreroll,K/DA 5
+kdaneekoreroll,Vệ Sĩ 2
+zerifast9,Jazz 3
+zerifast9,Vệ Sĩ 2
+jazzyuumi,Jazz 3
+jazzyuumi,Vệ Sĩ 2
+nidalee9,Biên Đạo 3
+nidalee9,Quản Lý 3
+nidalee9,Heartsteel 3
+vimundo9,Vệ Sĩ 4
+vimundo9,EDM 2
+vimundo9,Tốc Kích 2
+sona10,Jazz 2
+sona10,R&B 2
+sona10,Vệ Sĩ 2
+truedamageakali,True Damage 5
+truedamageakali,Đồ Tể 2
+truedamageakali,Hitmaker 2
+baronnashor,Phi Thường 3
+baronnashor,Dũng Sĩ 2
+baronnashor,Vệ Sĩ 2
+comp_notes: @table(141) comp,kind,text
+bodyguard6jax,step,Thua liên tiếp trước băng chuyền giai đoạn 2 để chọn đúng đồ cho Jax.
+bodyguard6jax,step,"Ở 3-2 lên cấp 6 và roll. Có Jax 2 sao và Nasus 2 sao thì dừng, gom lại 50 vàng rồi roll nhẹ."
+bodyguard6jax,step,"Superstar cần bốn tướng 3 sao, nên nhắm thêm Kennen hoặc Lillia 3 sao."
+bodyguard6jax,item,"Jax bắt buộc có Ý Chí Titan, Huyết Kiếm và Ngọn Giáo Shojin."
+bodyguard6jax,item,"Đồ hỗ trợ (Trượng Hư Vô, Quỷ Thư Morello, Bùa Đỏ) ghép sớm cho Seraphine."
+bodyguard6jax,tip,"Ưu tiên lấy Vi ở băng chuyền, vì Vi tăng sát thương cho Jax qua EDM."
+slayerviego,step,Roll lên sao cho Viego và Briar.
+slayerviego,step,Cấp 8 thêm Garen để kích Biên Đạo.
+slayerviego,item,"Đồ chí mạng (Vô Cực Kiếm, Bàn Tay Công Lý) cho Viego."
+slayerviego,item,"Đồ đấu sĩ (Huyết Kiếm, Móng Vuốt Sterak) cho Briar."
+slayerviego,tip,"Hệ Emo của Amumu chặn các ô xung quanh, nên đặt Amumu một mình ở hàng trước."
+slayerviego,tip,Yone có đồ thì K'Sante là lựa chọn thay tốt.
+annieashereroll,step,Roll tìm 3 sao ở cấp 6. Đội cuối cũng chốt ở cấp 6.
+annieashereroll,item,"Ashe: Kiếm Tử Thần, Vô Cực Kiếm, Cung Xanh."
+annieashereroll,item,"Lulu: đồ năng lượng như Bùa Xanh, Ngọn Giáo Shojin."
+dravenkaisareroll,step,"Giữ Draven và Kai'Sa từ giai đoạn 2, lên cấp 7 ở 3-2 và roll tới khi cả hai lên 3 sao."
+dravenkaisareroll,step,"Braum, Yorick, Gragas đứng hàng đầu; Gnar và Olaf lấp chỗ và cho thêm mốc tộc hệ."
+dravenkaisareroll,step,Ổn định rồi mới lên cấp 8 để thêm tướng đỡ đòn.
+dravenkaisareroll,item,"Draven: Vô Cực Kiếm, Ngọn Giáo Shojin, Chùy Đoản Côn. Kai'Sa: Cuồng Đao Guinsoo, Cung Xanh, Bùa Đỏ."
+dravenkaisareroll,item,"Braum cầm đồ đỡ đòn: Thú Tượng Thạch Giáp, Giáp Tâm Linh, Giáp Máu Warmog."
+juggernautvayne,step,Giữ máu ở giai đoạn 2–3 bằng tướng Dũng Sĩ và Beach Pop đang có.
+juggernautvayne,step,"Lên cấp 7 khoảng 3-5 để mở Vayne, lên cấp 8 ở 4-1 rồi roll tìm Zac, Yorick, Graves 2 sao."
+juggernautvayne,step,Cấp 9 thêm một tướng đỡ đòn 5 vàng.
+juggernautvayne,item,"Vayne: Cuồng Đao Guinsoo, Kraken's Fury, Cung Xanh."
+juggernautvayne,item,"Zac đứng giữa hàng đầu với Thú Tượng Thạch Giáp, Áo Choàng Lửa, Giáp Máu Warmog."
+juggernautvayne,item,Dư găng thì ghép Găng Đạo Tặc cho Pyke.
+juggernautvayne,tip,"Dũng Sĩ cho tuyến đầu Chống Chịu tăng theo lượng máu đã mất, nên hàng trước đứng lâu dù ít đồ."
+juggernautvayne,tip,"Đây là đội được chơi nhiều nhất trong meta hiện tại, nên dễ bị tranh Vayne và Zac."
+swiftstrikerkayle,step,Lên cấp 7 khoảng 3-5 để mở Kayle. Đang chuỗi thắng thì lên 7 sớm ở 3-2 hoặc 3-3.
+swiftstrikerkayle,step,Roll ở cấp 8 để lên sao cho Kayle và đội.
+swiftstrikerkayle,step,Cấp 9 thêm Zeri hoặc Smeech.
+swiftstrikerkayle,item,"Cuồng Đao Guinsoo cho Kayle là bắt buộc, ghép đầu tiên để giữ nhịp."
+swiftstrikerkayle,item,"Quỷ Thư Morello, Bùa Đỏ, Trượng Hư Vô cho Mel. Kayle còn thiếu đồ thì dồn cho Kayle trước."
+swiftstrikerkayle,tip,"Smeech: ở đội này, thêm một tướng Heartsteel lúc lên cấp 9 là đủ 9 tộc hệ."
+swiftstrikerkayle,tip,Kayle là một trong số ít carry phép cầm được Guinsoo.
+ahrialune,step,Lên cấp 8 rồi roll tìm Ahri và Garen 2–3 sao.
+ahrialune,step,Ahri và Garen không phải tướng mở khoá nên cuối giai đoạn 3 và đầu giai đoạn 4 đội hơi yếu. Giữ máu bằng tướng mạnh đang có.
+ahrialune,step,Cấp 9 thêm Nidalee.
+ahrialune,item,Ưu tiên đồ cho Ahri và Garen.
+ahrialune,item,"Garen nhận thêm khiên từ Synthwave nên hợp đồ khiên và hồi máu: Móng Vuốt Sterak, Protector's Vow, Vương Miện Hoàng Gia, Giáp Tâm Linh. Sterak còn giúp tiêu hết Kiếm B.F."
+ahrialune,item,Malzahar đã giảm kháng phép của địch nên Trượng Hư Vô và Ionic Spark không cần thiết.
+ahrialune,tip,"Alune: mở ở vòng quái 3-7, nhớ giữ sẵn tướng Prodigy và Heartsteel trên hàng chờ."
+ahrialune,tip,Biến thể Jazz dùng Yuumi hoặc Mel làm carry phụ.
+classicaljhin,step,Mở Samira sớm nhất có thể. Samira 2 sao giữ đồ của Jhin trong lúc bạn mở Thresh.
+classicaljhin,step,Mở Thresh trước 4-2. Có Renata Glasc sớm giúp tích thời gian mê hoặc nhanh hơn.
+classicaljhin,step,"Lên cấp 8 mở Vladimir, rồi roll nếu máu còn cho phép."
+classicaljhin,step,Cấp 9 thêm một tướng Hitmaker để mở Smeech.
+classicaljhin,item,Ưu tiên đồ cho Thresh và Jhin.
+classicaljhin,item,"Vladimir phải tung chiêu lần thứ 5 nên cần đồ năng lượng: Ngọn Giáo Shojin, Mũ Thích Nghi hoặc Bùa Xanh."
+classicaljhin,tip,Vladimir và Thresh là tướng mở khoá nên giai đoạn 4 khá ổn định.
+classicaljhin,tip,"Lõi trang bị rất đáng lấy vì Mel cũng làm carry được bên cạnh Thresh, Jhin và Vladimir."
+rockaurora,step,Giữ máu ở giai đoạn 2–3 bằng tướng Rock và Renegade đang có.
+rockaurora,step,"Lên cấp 8 ở 4-1 rồi roll tìm Aurora 2 sao trước, sau đó tới Locke và Alistar."
+rockaurora,step,Aurora đứng hàng cuối; Locke đứng hàng hai để lao vào hàng sau địch cùng chiêu kết liễu của Pyke.
+rockaurora,item,"Aurora: Găng Bảo Thạch, Ngọn Giáo Shojin, Trượng Hư Vô. Vụ nổ ưu tiên 2 kẻ địch nhiều Máu nhất, thường là tuyến đầu có Kháng Phép cao, nên Trượng Hư Vô rất đáng giá."
+rockaurora,item,"Locke là carry phụ: Áo Choàng Bóng Tối, Bàn Tay Công Lý."
+rockaurora,item,Alistar cầm đồ đỡ đòn.
+rockaurora,tip,"Vụ nổ của Aurora đánh trúng cả đội địch, nên đội vẫn gây sát thương đều khi đối thủ đổi vị trí. Về cuối ván mục tiêu thực tế là hạng 2 đến 4."
+qiyanaevelynn,step,"Ở 3-2 lên cấp 6 và roll. Qiyana 2 sao và tướng đỡ đòn đã lên sao thì dừng, gom lại 50 vàng rồi roll nhẹ."
+qiyanaevelynn,step,"Khi Qiyana và Gragas đã 3 sao, lên cấp 7 tìm Evelynn và Ekko 3 sao."
+qiyanaevelynn,step,"Không đủ Renegade 5 và thiếu đồ cho Graves hoặc Aurora thì đặt True Damage 5, hoặc K/DA cùng Ezreal."
+qiyanaevelynn,item,"Thứ tự đồ: Qiyana trước, rồi tướng đỡ đòn (Ekko hoặc Gragas), rồi Evelynn."
+qiyanaevelynn,item,Bộ đồ tốt nhất của Qiyana: Áo Choàng Bóng Tối và 2 Bàn Tay Công Lý.
+qiyanaevelynn,item,"Nhờ nội tại, Evelynn cầm được đồ hỗ trợ như Ionic Spark, Quỷ Thư Morello, Cung Xanh, Áo Choàng Lửa."
+qiyanaevelynn,tip,Đừng giữ chuỗi thua với True Damage. Đổi thưởng mỗi 4 vòng để nhắm Bản Sao Tướng Nhỏ cho Qiyana.
+trickshotvayne,step,Đầu ván chơi giống Juggernaut Vayne.
+trickshotvayne,step,"Lên cấp 8 ở 4-1, thay Graves bằng Draven và Braum để kích Xạ Thuật Sư."
+trickshotvayne,step,"Roll tìm Vayne 2 sao trước, rồi tới Braum và Zac."
+trickshotvayne,item,"Vayne: Cuồng Đao Guinsoo, Kraken's Fury, Cung Xanh. Đòn nảy của Xạ Thuật Sư ăn theo sát thương đòn đánh."
+trickshotvayne,item,"Braum cầm đồ đỡ đòn: Thú Tượng Thạch Giáp, Giáp Tâm Linh, Giáp Máu Warmog."
+trickshotvayne,tip,Ít người chơi nên ít bị tranh tướng hơn Juggernaut Vayne.
+jazzjinx,step,"Bình thường lên cấp 7 khoảng 3-5 để mở Jinx, rồi roll ở cấp 8. Đang chuỗi thắng hoặc dư vàng thì lên 7 sớm ở 3-2 hoặc 3-3."
+jazzjinx,step,Lên cấp 9 sẽ tự mở được Smeech để hoàn thiện đội.
+jazzjinx,item,Cuồng Đao Guinsoo cho Jinx là bắt buộc. Hai ô còn lại ưu tiên chí mạng: Vô Cực Kiếm và Cung Xanh.
+jazzjinx,item,"Jinx dùng được nhiều đồ vật lý, nên ghép được món nào thì ghép."
+jazzjinx,item,Yuumi cầm được đồ của Mel: tướng nào nhiều sao hơn thì đưa đồ cho tướng đó.
+jazzjinx,tip,Lấy lõi kinh tế đầu tiên để mở Jinx sớm và bắt đầu chuỗi thắng.
+jazzjinx,tip,"Đội 4 vàng, không cần tướng 5 vàng, không có điều kiện mở khoá phức tạp: rất ổn định, hợp người mới."
+prodigyreroll,step,"Roll ở cấp 7. Đội xoay quanh hai tướng Prodigy 3 vàng, với Ekko và Braum là lõi."
+prodigyreroll,step,Amumu có thể thay Leona làm đỡ đòn chính.
+prodigyreroll,step,Mở được Baron Nashor thì đội có cơ hội về nhất cao. Baron chiếm 2 ô nên hạ xuống Prodigy 4 để đặt vừa.
+prodigyreroll,item,Ưu tiên đồ cho Malzahar. Prodigy đã cho năng lượng nên đồ năng lượng không gấp.
+prodigyreroll,item,Quỷ Thư Morello hoặc Bùa Đỏ cho Alune.
+prodigyreroll,item,"Malzahar đã giảm kháng phép của địch nên thường không cần Trượng Hư Vô, trừ khi dư Cung Gỗ."
+hyperpopreroll,step,"Roll nhẹ ở cấp 5, lên 6 sớm nhất có thể để đặt Swain (lõi của hệ) rồi roll ở 6."
+hyperpopreroll,step,Khi Ziggs hoặc Kobuko lên 3 sao thì lên 6 và tiếp tục roll nhẹ.
+hyperpopreroll,step,Từ cấp 8 thêm Biên Đạo và Tốc Kích cho đủ hệ.
+hyperpopreroll,item,Thú Tượng Thạch Giáp cho Kobuko là bắt buộc. Chủ động lấy ở băng chuyền.
+hyperpopreroll,item,"Cuồng Đao Guinsoo cho Ziggs giúp đầu và giữa ván, về sau chuyển cho Seraphine và Teemo."
+hyperpopreroll,item,"Seraphine cầm đồ hỗ trợ: Quỷ Thư Morello, Trượng Hư Vô, Bùa Đỏ."
+hyperpopreroll,tip,Đội chủ yếu tướng 1–2 vàng. Phần thưởng Hyperpop và Superstar cho Bản Sao Tướng để hoàn thiện đội.
+swiftstrikerrenekton,step,"Giữ vàng tới cấp 6 ở khoảng 3-1, roll chậm trên mốc 50 vàng để có Renekton, Ashe và Jax 3 sao."
+swiftstrikerrenekton,step,Mở Ashe và Zac trong lúc roll; đủ 3 sao thì lên cấp 7–8 thêm Vi và Galio cho tuyến trên chắc hơn.
+swiftstrikerrenekton,tip,"Đội cần ba tướng 2 vàng lên 3 sao, đừng bán Renekton, Ashe hay Jax ở giai đoạn 2 dù đang thua."
+pentakillkayle,step,"Giữ máu đầu trận bằng Gnar, Olaf, Karthus và Yorick."
+pentakillkayle,step,"Lên cấp 7 để mở Kayle, lên 8 ở 4-1 và gom sao cho các tướng Pentakill để mở Mordekaiser."
+pentakillkayle,step,Cấp 8–9 thêm Viego và Swain cho đủ Pentakill 7.
+pentakillkayle,tip,Ấn Pentakill đặt lên Locke hoặc một tướng tuyến trên giúp chạm mốc 7 sớm hơn một cấp.
+ionicsparkjinx,step,"Đầu trận chơi Annie, Elise và các tướng Ionic Spark rẻ; mở Tibbers sớm bằng Annie 2 sao."
+ionicsparkjinx,step,"Lên cấp 8 ở 4-1, cấp 9 ở khoảng 4-5 hoặc 5-1 để thêm Miss Fortune."
+ionicsparkjinx,step,Đủ Ionic Spark 7 thì mở Gwen làm carry thứ hai.
+ionicsparkjinx,tip,"Đội cần cấp 9, nên đừng roll mạnh ở cấp 7: giữ lãi để lên cấp."
+swiftstrikerbard,step,Lên cấp 7 ở khoảng 4-1 và roll tới khi Bard và Amumu lên 3 sao.
+swiftstrikerbard,step,Ổn định rồi lên cấp 8 thêm Mel làm carry phụ.
+swiftstrikerbard,tip,Đội tranh tướng 3 vàng với Swiftstriker Kayle và Bodyguard Jax; thấy bàn khác giữ nhiều Bard thì đổi hướng sớm.
+heavenscalexayah,step,"Đưa Xayah lên sân càng sớm càng tốt: Wukong, Lee Sin và Janna đều chỉ mở khi Xayah đang có trên sân."
+heavenscalexayah,step,"Lên cấp 8 ở 4-1, thêm Wukong làm tuyến đầu và Lee Sin."
+heavenscalexayah,step,Cấp 9 thêm Janna và Jinx.
+heavenscalexayah,tip,"Cổ Phong mạnh dần theo cấp người chơi, nên ưu tiên lên cấp hơn là roll."
+kdaneekoreroll,step,"Giữ chuỗi bằng Neeko, Lillia và Gragas từ giai đoạn 2; lên cấp 5 ở 2-5 rồi roll chậm trên mốc 50 vàng."
+kdaneekoreroll,step,"Neeko và Lillia lên 3 sao thì lên cấp 6, roll tiếp cho Seraphine và Gragas 3 sao."
+kdaneekoreroll,step,"Ổn định rồi lên cấp 7–8 thêm Evelynn, Ekko và Leona; gom đủ sao K/DA thì mở thêm Akali."
+kdaneekoreroll,tip,"Đồ phép dồn cho Neeko trước, Seraphine cầm bộ thứ hai; Gragas giữ hết đồ đỡ đòn."
+zerifast9,step,"Đầu trận chơi đội mạnh nhất từ tướng đang có, ưu tiên giữ máu và lãi; lên cấp 8 ở 4-1."
+zerifast9,step,"Lên cấp 9 ở khoảng 4-5 hoặc 5-1, roll tìm Zeri và tuyến trước 5 vàng."
+zerifast9,step,Đủ 9 tộc hệ ở cấp 9 thì mở Smeech; giữ chuỗi thắng (hoặc thua) ở cấp 8 trở lên để mở Rakan.
+zerifast9,tip,"Đồ của Zeri cứ ghép sớm và cho một tướng đánh thường tạm cầm, có Zeri thì chuyển sang."
+jazzyuumi,step,"Đầu trận giữ chuỗi bằng Illaoi, Lucian và các tướng đỡ đòn rẻ."
+jazzyuumi,step,"Lên cấp 8 ở 4-1, roll tìm Yuumi, Ahri, Garen và Leona."
+jazzyuumi,step,Cấp 9 thêm Smeech nếu đội đủ 9 tộc hệ.
+jazzyuumi,tip,"Khác bản Jazz Jinx: Yuumi là carry chính, không cần Jinx; hợp khi bạn nhặt được đồ phép thay vì đồ đánh thường."
+nidalee9,step,"Giữa trận chơi như Ahri Alune: Ahri giữ đồ phép, Garen và Leona đỡ đòn."
+nidalee9,step,"Lên cấp 8 ở 4-1, cấp 9 ở khoảng 4-5; roll tìm Nidalee và Dr. Mundo."
+nidalee9,step,"Có Nidalee thì chuyển bộ đồ phép tốt nhất sang Nidalee, Ahri cầm đồ còn lại."
+nidalee9,tip,"Nidalee đổi dạng liên tục: dạng báo lao vào hàng sau, dạng người hồi máu và ném lao, nên đặt ở hàng sau phía góc."
+vimundo9,step,"Đầu trận dựng Vệ Sĩ với Jax, Nasus, Leona để giữ máu."
+vimundo9,step,"Lên cấp 8 ở 4-1 tìm Vi và Rell, cấp 9 ở 5-1 thêm Dr. Mundo và Zeri."
+vimundo9,step,Vi chưa có thì để Jax cầm tạm đồ của Vi.
+vimundo9,tip,"Vi lao thẳng vào mục tiêu nguy hiểm nhất, nên đứng ở hàng đầu phía đối diện carry của địch."
+sona10,step,"Chơi đội Zeri hoặc Vi cấp 9 trước, mở Smeech ở cấp 9."
+sona10,step,"Giữ lãi để lên cấp 10, đặt đủ tướng Collab của ván để mở Sona."
+sona10,step,Có Sona thì thay tướng yếu nhất; Rakan mở được ở cấp 8 trở lên bằng chuỗi thắng hoặc thua.
+sona10,tip,Đội này mạnh nhất cuối trận nhưng tốn rất nhiều vàng; máu dưới 40 trước cấp 10 thì dừng ở cấp 9 với bản Zeri.
+truedamageakali,step,"Kích True Damage 3 từ giai đoạn 2, chọn mặt theo chuỗi thắng hoặc thua và tích Hào Nhoáng."
+truedamageakali,step,"Cấp 7 mở Yasuo, cấp 8 kích True Damage 5."
+truedamageakali,step,"Đủ 320 Hào Nhoáng thì mở Akali, lên cấp 9 thêm Miss Fortune."
+truedamageakali,tip,Không gom sao K/DA: mở Akali K/DA trước sẽ khoá mất Akali True Damage.
+baronnashor,step,"Lấy Malzahar từ giai đoạn 3, mua mọi nhạc cụ hiện trong cửa hàng."
+baronnashor,step,"Cấp 7 mở Alune, giữ tuyến trước dày để Malzahar tích sát thương."
+baronnashor,step,"Đủ 5 nhạc cụ và 60.000 sát thương thì Baron xuất hiện; đồ của Malzahar giữ nguyên, Baron cầm đồ vật lý."
+baronnashor,tip,Đội này phụ thuộc may mắn nhạc cụ; tới 4-5 mà còn thiếu từ 2 nhạc cụ thì chuyển sang Ahri Alune.
+unlock_tips: @table(32) champ,text,hard,how
+Seraphine,roll 4 lần trước băng chuyền giai đoạn 2.,1,""
+Tibbers,"có Annie 2 sao cầm 1 trang bị trên sân. Roll ở cấp 6 tới khi có Annie 2 sao, mở xong thì bán Annie.",1,""
+Yasuo,"cấp 7 trở lên, tổng 6 sao từ tướng True Damage hoặc Đồ Tể khác nhau.",1,""
+Ashe,một tướng Beach Pop cầm 2 trang bị trên sân.,1,""
+Lulu,tướng Hyperpop tung chiêu 10 lần khi hệ đang kích.,1,""
+Zac,cấp 7 trở lên với 5 tướng Beach Pop hoặc Juggernaut khác nhau.,1,""
+Vayne,"cấp 7 trở lên, tổng 5 sao từ tướng Rock hoặc Trickshot khác nhau.",1,""
+Pyke,cấp 7 trở lên và kết thúc giao tranh với từ 85 vàng.,2,"Ở cấp 7 trở lên, kết thúc một giao tranh với từ 85 vàng. | Hợp với đội giữ lãi: tích tới 85 vàng ở 4-1 hoặc 4-2 rồi mới roll."
+Kayle,cấp 7 trở lên với 4 tướng Pentakill hoặc Tốc Kích khác nhau.,1,""
+Smeech,cấp 9 với 9 tộc hệ không độc nhất.,3,"Giữ lãi 50 vàng từ giai đoạn 3 để lên cấp 9 trong khoảng 4-5 tới 5-1. | Tính các tộc/hệ đã kích hoạt và không phải tộc/hệ độc nhất. R&B được tính theo bản sửa ngày 18/12. | Ưu tiên tướng có 3 tộc hệ (Alune, Ekko, Jax) và tuyến trước nối được hai mốc (Leona, K'Sante, Galio). | Thiếu một tộc hệ thì gắn Ấn, hoặc đặt tạm một tướng rẻ trên hàng chờ lên sân cho đủ mốc 2 rồi bán sau khi mở."
+Alune,cấp 7 trở lên với 4 tướng Heartsteel hoặc Prodigy khác nhau.,1,""
+Samira,"một tướng Classical, Renegade hoặc Trickshot cầm 2 trang bị.",1,""
+Thresh,địch bị tướng Classical mê hoặc tổng cộng 275 giây.,2,Tướng Cổ Điển mê hoặc theo cách riêng; Nasus và Vladimir giữ địch lâu nhất. | Kích Cổ Điển 4 và để tướng mê hoặc đứng nơi đụng nhiều địch.
+Vladimir,cấp 8 trở lên và chỉ 1 tướng ở 2 hàng trên cùng.,2,"Ở cấp 8, xếp toàn bộ đội vào 2 hàng sau, chỉ để đúng 1 tướng ở 2 hàng trên. | Điều kiện kiểm tra theo vị trí khi giao tranh bắt đầu; mở xong thì xếp lại đội như bình thường."
+Alistar,cấp 7 trở lên và có Giáp Lưới trên một tướng Pháp Sư hoặc Xạ Thủ.,1,""
+Evelynn,đặt 3 tướng K/DA hoặc Renegade khác nhau. Mở trước khi roll ở 3-2. Không kịp thì mở Samira ở 2-7 rồi mở Evelynn ở 3-1.,1,""
+Jinx,cấp 7 trở lên và có 3 trang bị trên một tướng Ionic Spark hoặc Hitmaker.,1,""
+Baron Nashor,"chơi Malzahar, mua đủ 5 nhạc cụ (mỗi bậc giá một món) hiện trong cửa hàng và để Malzahar gây tổng 60.000 sát thương.",3,"Lấy Malzahar từ giai đoạn 3 và cho cầm đồ phép để tích sát thương nhanh. | Mua mọi nhạc cụ hiện trong cửa hàng; mỗi món còn cho cả đội Sức Mạnh Phép Thuật nên mua sớm không phí. | Giữ Malzahar sống lâu bằng tuyến trước Leona, K'Sante, Braum; theo dõi số sát thương tích luỹ trên biểu tượng hệ Nhạc Sĩ. | Baron chiếm 2 ô trên sân, chừa chỗ trước khi mở."
+Kobuko,có Ziggs 2 sao cầm 1 trang bị.,1,""
+Tristana,hạ 5 mạng khi Hyperpop đang kích.,1,""
+Teemo,gom 900 điểm Hype của Hyperpop.,2,"Phấn Khích tăng theo sao của tướng Hyperpop sau mỗi giao tranh người chơi; lên 3 sao Ziggs, Kobuko sớm. | Kích mốc Hyperpop cao hơn để nhận thêm Phấn Khích mỗi vòng."
+Mordekaiser,tổng 9 cấp sao từ các tướng Pentakill khác nhau (ví dụ ba tướng 3 sao).,2,"Cần 9 cấp sao từ các tướng Pentakill khác nhau: ba tướng 3 sao (Gnar, Olaf, Karthus) hoặc nhiều tướng 2 sao. | Reroll ở cấp 5–6 với Gnar và Olaf, sau đó thêm Karthus."
+Gwen,người hâm mộ Ionic Spark cổ vũ đủ 250 lần trong các giao tranh.,2,"Người hâm mộ cổ vũ mỗi 4 giây cho từng thành viên Ionic Spark, nên càng nhiều thành viên sống lâu thì đếm càng nhanh. | Kích Ionic Spark 5 trở lên và giữ tuyến trước dày để giao tranh kéo dài."
+Wukong,đồng đội gây tổng 25000 sát thương trong lúc Xayah có trên sân.,2,Đặt Xayah lên sân và để đội đánh lâu; đội mạnh về sát thương sẽ mở trong vài trận.
+Lee Sin,gây tổng 40 sát thương lên người chơi khác trong lúc Xayah có trên sân.,2,Đặt Xayah lên sân và thắng giao tranh người chơi; mỗi trận thắng gây sát thương lên người chơi kia.
+Janna,kiếm đủ 25 vàng lợi tức trong lúc Xayah có trên sân.,2,Giữ Xayah trên sân trong khi tích vàng: mỗi vòng có lãi 5 vàng là đủ 25 sau 5 vòng.
+Akali,"tổng 12 cấp sao từ các tướng K/DA khác nhau, khi chưa mở Akali True Damage.",2,"Tính tổng sao của các tướng K/DA khác nhau trên sân: ví dụ Neeko 3 sao, Lillia 3 sao, Gragas 3 sao và Seraphine 3 sao là đủ 12. | Reroll cấp 5–6 lên 3 sao các tướng 1–2 vàng là cách nhanh nhất; Ấn K/DA giúp thêm một tướng vào hệ."
+Rakan,thắng 4 trận liên tiếp hoặc thua 3 trận liên tiếp khi đang ở cấp 8 trở lên.,3,"Lên cấp 8 sớm (3-5 tới 4-1) lúc đang có chuỗi thắng, rồi giữ đội đủ mạnh để thắng tiếp 4 trận. | Đang chuỗi thua mà máu còn nhiều thì có thể thua thêm 3 trận liên tiếp ở cấp 8, vừa mở Rakan vừa ăn vàng chuỗi thua. | Đừng đổi đội quá nhiều giữa các trận: một trận thắng chen vào sẽ làm đứt chuỗi thua và ngược lại."
+Akali True Damage,kiếm 320 Hào Nhoáng của hệ True Damage khi chưa mở Akali K/DA.,3,"Akali True Damage và Akali K/DA loại trừ nhau: đừng gom đủ 12 sao K/DA trước. | Kích True Damage (3 tướng: Kennen, Qiyana, Ekko, Senna) từ sớm và chọn Mặt A nếu đang thắng, Mặt B nếu đang thua. | Ở các vòng đổi thưởng, chọn Tiếp Tục Vươn Lên cho tới khi đủ 320 Hào Nhoáng. Trang Tính True Damage giúp ước lượng còn bao nhiêu vòng."
+Aphelios,có Alune hoặc Yone 2 sao trên sân.,1,""
+Sona,"cấp 10 trở lên, các tướng Collab trên sân được truyền cảm hứng tổng 20 lần trong giao tranh người chơi.",3,"Mỗi ván có một nhóm 5–6 tướng ngẫu nhiên mang hệ Collab; xem tướng nào có biểu tượng Collab ở đầu trận. | Cần kinh nghiệm rất lớn: giữ lãi, chỉ roll để ổn định máu, nhặt lõi cho kinh nghiệm hoặc tăng cấp tối đa nếu có. | Lên cấp 10 rồi đặt ít nhất 3 tướng Collab để kích hệ; tướng Collab được truyền cảm hứng sau 8 lần nhận hoặc gây sát thương, nên để họ ở tuyến trước sẽ đếm nhanh hơn."
+Taliyah,"khi giao tranh bắt đầu, các ô kề nhạc cụ Beach Pop có đủ 5 tướng thuộc 5 bậc giá khác nhau.",2,"Beach Pop cho nhạc cụ đặt trên bàn; các ô kề nhạc cụ là ô Beach Pop. | Chuẩn bị một tướng mỗi bậc giá 1, 2, 3, 4, 5 vàng, xếp tất cả lên các ô kề nhạc cụ trước một trận rồi xếp lại sau khi mở."
+comp_unlocks: @table(57) comp,champ
+bodyguard6jax,Seraphine
+bodyguard6jax,Tibbers
+slayerviego,Yasuo
+annieashereroll,Ashe
+annieashereroll,Lulu
+annieashereroll,Zac
+juggernautvayne,Vayne
+juggernautvayne,Zac
+juggernautvayne,Pyke
+swiftstrikerkayle,Kayle
+swiftstrikerkayle,Smeech
+ahrialune,Alune
+classicaljhin,Samira
+classicaljhin,Thresh
+classicaljhin,Vladimir
+rockaurora,Pyke
+rockaurora,Alistar
+qiyanaevelynn,Evelynn
+qiyanaevelynn,Pyke
+qiyanaevelynn,Samira
+trickshotvayne,Vayne
+trickshotvayne,Zac
+trickshotvayne,Pyke
+jazzjinx,Jinx
+jazzjinx,Smeech
+prodigyreroll,Alune
+prodigyreroll,Baron Nashor
+hyperpopreroll,Seraphine
+hyperpopreroll,Kobuko
+hyperpopreroll,Lulu
+hyperpopreroll,Tristana
+hyperpopreroll,Teemo
+swiftstrikerrenekton,Ashe
+swiftstrikerrenekton,Zac
+pentakillkayle,Kayle
+pentakillkayle,Mordekaiser
+ionicsparkjinx,Jinx
+ionicsparkjinx,Gwen
+ionicsparkjinx,Tibbers
+heavenscalexayah,Wukong
+heavenscalexayah,Lee Sin
+heavenscalexayah,Janna
+heavenscalexayah,Alune
+heavenscalexayah,Jinx
+kdaneekoreroll,Seraphine
+kdaneekoreroll,Evelynn
+kdaneekoreroll,Akali
+zerifast9,Smeech
+zerifast9,Rakan
+nidalee9,Alune
+sona10,Sona
+sona10,Smeech
+sona10,Rakan
+truedamageakali,Akali True Damage
+truedamageakali,Yasuo
+baronnashor,Baron Nashor
+baronnashor,Alune
+ranks: @table(5) id,name,color,goal,who,warn,easy,top
+sat-dong,Sắt – Đồng,"#9c8f86",Học một đội hình thật kỹ và đừng tiêu sạch vàng ở giai đoạn 2.,"Bạn mới chơi hoặc hay về đáy bảng. Vấn đề thường không phải đội hình, mà là tiêu vàng quá sớm và đặt tướng sai chỗ.","Ghép đồ rồi rải cho bất kỳ ai, đến lúc có carry thì không biết đồ nằm ở đâu. Cho tướng cầm tạm cùng kiểu với carry (đánh thường hay phép) để sau chỉ cần bán nó là lấy đồ về.",true,""
+bac-vang,Bạc – Vàng,"#c9b26b","Chọn đội theo trang bị bạn có, không theo đội bạn thích.",Bạn đã biết chơi một đội nhưng ván nào cũng cố ép nó. Bước tiếp theo là đọc mảnh trang bị đầu ván.,Roll hết vàng ở 3-2 chỉ vì thua 2 trận liền. Một lần roll sớm như vậy thường khiến cả giai đoạn sau cạn tiền.,true,S
+bach-kim,Bạch Kim – Lục Bảo,"#5ee0c0",Linh hoạt: sẵn sàng đổi hướng ở giai đoạn 3 khi trận đấu yêu cầu.,Bạn top 4 khá đều nhưng ít khi về nhất. Cái thiếu thường là thời điểm roll và khả năng đọc sảnh.,Cố theo đội bậc S khi 3 người khác cũng đang chơi nó. Đội bậc A ít người tranh thường về nhất dễ hơn.,false,A
+kim-cuong,Kim Cương,"#7fb4ff","Tối ưu từng vòng: vị trí, máu và thời điểm lên cấp 9.",Ở đây ai cũng biết đội meta. Khác biệt nằm ở chi tiết nhỏ mỗi vòng và đội hình tình huống.,"Giữ đội ổn định quá lâu thay vì nâng cấp. Ở rank này, đội đủ dùng ở 4-1 thường bị vượt ở 5-1.",false,S
+cao-thu,Cao Thủ trở lên,"#ff5d73",Đọc meta trước người khác và chơi đội ít bị tranh.,"Mỗi điểm LP đều đến từ chi tiết. Bạn cần nắm meta theo ngày, không theo tuần.","Cứng nhắc theo một đội vì nó đang mạnh trên bảng xếp hạng. Ở rank cao, cả sảnh cũng đọc cùng bảng đó.",false,""
+rank_habits: @table(20) rank,title,text
+sat-dong,Chơi đúng một đội dễ,Chọn một đội gắn nhãn Dễ chơi và dùng nó 10 ván liền. Bạn sẽ thuộc trang bị và vị trí mà không cần nghĩ.
+sat-dong,"Giữ mốc 10, 20, 30 vàng",Chỉ tiêu phần vàng vượt mốc. Vàng giữ lại sinh lãi mỗi vòng.
+sat-dong,Lên cấp theo lịch,"Đội lên cấp: theo nhịp ở mục Kiến thức nền, đừng roll trước cấp 7–8 trừ khi máu dưới 40. Đội reroll: roll chậm ở đúng cấp ghi trên thẻ đội, phần vàng trên 50."
+sat-dong,"Đỡ đòn trước, carry sau","Tướng máu trâu ở hàng đầu, carry ở góc hàng cuối, tránh bị lao vào."
+bac-vang,Có 2–3 đội tủ,"Một đội dùng đồ vật lý, một đội dùng đồ phép. Mảnh đồ ở băng chuyền đầu tiên quyết định đi hướng nào."
+bac-vang,"Chuỗi thắng hoặc chuỗi thua, đừng lửng lơ",Mạnh thì đặt đội tốt nhất để giữ chuỗi thắng. Yếu thì thua có chủ đích để lấy vàng và lượt chọn sớm.
+bac-vang,Ưu tiên đồ hoàn chỉnh,"Ghép đồ sớm cho tướng đang dùng, sau đó chuyển dần sang carry thật."
+bac-vang,Đọc kỹ lõi trước khi chọn,Lõi hợp với đội đang có tốt hơn lõi mạnh nhưng phải đổi hướng.
+bach-kim,Xem sảnh mỗi giai đoạn,"Lướt bàn cờ đối thủ ở đầu giai đoạn 3 và 4. Nếu 2 người cùng gom carry của bạn, đổi sang đội khác cùng trang bị."
+bach-kim,Biết khi nào roll mạnh,"Roll lớn ở cấp 8 (thường 4-2) với đội lên cấp, hoặc ngay cấp reroll với đội reroll. Giữ ít nhất 30–50 vàng cho lần roll đó."
+bach-kim,Giữ máu như tài nguyên,Trên 60 máu thì được tham lãi. Dưới 40 máu thì tiêu vàng để ổn định đội ngay.
+bach-kim,Học 4–5 đội bậc S/A,Đủ đa dạng để luôn có một hướng ít người tranh.
+kim-cuong,Xoay vị trí theo đối thủ,"Xem đối thủ vòng tới có sát thủ, móc kéo hay sát thương lan để đổi chỗ carry trước khi đánh."
+kim-cuong,Nắm điều kiện mở khóa,Nhiều tướng Mùa 19 cần mở khóa. Lên kế hoạch từ giai đoạn 3 để kịp có chúng ở cấp 8–9.
+kim-cuong,Chơi đội tình huống khi có điểm vào,"Xayah sớm, Viego sớm: những đội này rất mạnh nếu điểm vào đến tự nhiên."
+kim-cuong,Tính đường lên cấp 9,Có đội cuối ổn định ở cấp 8 thì giữ máu và gom vàng để lên 9 thêm tướng 5 vàng.
+cao-thu,Theo dõi số liệu meta,Xem mục Meta: tướng và đồ bị tranh nhiều cho biết hướng nào sẽ chật chội trong sảnh.
+cao-thu,Quyết định ở 2-1 và 3-2,Mỗi quyết định kinh tế ở hai mốc này ảnh hưởng lớn đến cả ván. Tính trước số vàng ở 4-1.
+cao-thu,Giữ tướng chặn đối thủ,"Khi dư ô dự bị, giữ một tướng mà người cùng hướng cần để làm chậm họ."
+cao-thu,Ghi lại mỗi ván,"Sau mỗi trận, ghi một quyết định sai. Lặp lại lỗi là thứ duy nhất khiến bạn tụt LP."
+level_timeline: @table(6) stage,label,color
+2-1,Cấp 4,"#9c8f86"
+2-5,Cấp 5,"#c9b26b"
+3-2,Cấp 6,"#5ee0c0"
+4-1,Cấp 7,"#7fb4ff"
+4-2,"Cấp 8, roll lớn","#e39a78"
+5-1,Cấp 9 nếu ổn định,"#c8aa6e"
+rules: @table(6) title,text
+Chọn chuỗi thắng hoặc chuỗi thua,Đầu ván cả hai đều cho tới 3 vàng mỗi vòng; đổi qua đổi lại là mất cả hai.
+"Giữ 10 vàng ở 2-3, 20 vàng ở 2-6",Mốc tiền đơn giản để có lãi từ sớm.
+Còn khoảng 30 máu thì tiêu vàng,Vàng còn trong túi khi bị loại là vàng bỏ phí. Chỉ tham vàng khi chắc lên được đội cuối không ai thắng nổi.
+Dồn 3 món cho một tướng,"Hiệu ứng trang bị cộng dồn tốt hơn rải đều. Đừng giữ quá 3 mảnh đồ cùng lúc, và ghép hết ở 5-1."
+"Carry đứng góc, đỡ đòn cùng phía",Carry tầm xa ở góc hàng cuối. Dời vào giữa khi gặp sát thủ hoặc khi carry đánh lan.
+Giai đoạn 2 chơi quanh tướng 1 vàng 2 sao,Giữ các cặp tướng 1 vàng từ giai đoạn 1 để lên 2 sao sớm.
+hero:
+  comp: Bodyguard 6 Jax
+  carry: Jax
+hero_units: @table(8) row,col,champ,star,label
+0,1,Leona,2,true
+0,3,Nasus,3,false
+0,5,K'Sante,2,false
+1,2,Vi,1,false
+1,5,Jax,3,true
+2,3,Kennen,2,false
+3,0,Seraphine,3,true
+3,6,Lillia,2,false
+hero_notes: @table(3) n=seq(1,1),x,y=seq(46,394,2),lines,link,row,col,dx,dy,arrow
+16,["Vệ Sĩ đứng hàng đầu","Leona, Nasus, K'Sante giữ","Giáp, Kháng Phép cho đội."],"Bodyguard 6 Jax, bậc S",0,1,-36,-36,"M206 96 C 236 112, 226 128, 190 142"
+452,["Jax 3★ là carry","đứng hàng hai, lao vào","khi tuyến đầu kéo đòn."],Bodyguard 6 Jax,1,5,36,-50,"M560 140 C 585 175, 540 215, 470 232"
+214,["Seraphine góc hàng cuối","3★, cầm Quỷ Thư Morello,","Ngọn Giáo, Trượng Hư Vô."],Bodyguard 6 Jax,3,0,-34,46,"M206 440 C 160 440, 140 428, 146 402"
+comp_pos: @table(224) comp,champ,row,col
+zerifast9,Nunu & Willump,1,1
+zerifast9,Leona,1,2
+zerifast9,K'Sante,1,3
+zerifast9,Rell,1,4
+zerifast9,Galio,1,5
+zerifast9,Rakan,1,7
+zerifast9,Smeech,2,6
+zerifast9,Zeri,4,1
+zerifast9,Bard,4,2
+nidalee9,Garen,1,2
+nidalee9,Dr. Mundo,1,3
+nidalee9,Leona,1,4
+nidalee9,K'Sante,1,5
+nidalee9,Yone,1,6
+nidalee9,Nidalee,4,1
+nidalee9,Ahri,4,2
+nidalee9,Alune,4,6
+nidalee9,Malzahar,4,7
+vimundo9,Nunu & Willump,1,1
+vimundo9,Nasus,1,2
+vimundo9,Leona,1,3
+vimundo9,Dr. Mundo,1,4
+vimundo9,K'Sante,1,5
+vimundo9,Rell,1,6
+vimundo9,Vi,1,7
+vimundo9,Jax,2,6
+vimundo9,Zeri,4,1
+pentakillkayle,Olaf,1,1
+pentakillkayle,Yorick,1,3
+pentakillkayle,Swain,1,4
+pentakillkayle,Mordekaiser,1,5
+pentakillkayle,Viego,1,6
+pentakillkayle,Locke,2,7
+pentakillkayle,Gnar,4,2
+pentakillkayle,Karthus,4,6
+pentakillkayle,Kayle,4,1
+ionicsparkjinx,Tibbers,1,1
+ionicsparkjinx,Shyvana,1,2
+ionicsparkjinx,Leona,1,3
+ionicsparkjinx,Annie,1,4
+ionicsparkjinx,Elise,1,5
+ionicsparkjinx,Gwen,1,6
+ionicsparkjinx,Aurora,4,6
+ionicsparkjinx,Miss Fortune,4,2
+ionicsparkjinx,Jinx,4,1
+sona10,Nunu & Willump,1,1
+sona10,Leona,1,2
+sona10,Dr. Mundo,1,3
+sona10,Rell,1,4
+sona10,K'Sante,1,5
+sona10,Galio,1,6
+sona10,Rakan,1,7
+sona10,Smeech,2,6
+sona10,Sona,4,1
+sona10,Mel,4,2
+truedamageakali,Qiyana,1,1
+truedamageakali,Kennen,1,2
+truedamageakali,K'Sante,1,3
+truedamageakali,Yone,1,4
+truedamageakali,Ekko,1,5
+truedamageakali,Yasuo,1,6
+truedamageakali,Akali True Damage,2,7
+truedamageakali,Senna,4,1
+truedamageakali,Miss Fortune,4,2
+baronnashor,Amumu,1,2
+baronnashor,Leona,1,3
+baronnashor,Baron Nashor,1,4
+baronnashor,Braum,1,5
+baronnashor,K'Sante,1,6
+baronnashor,Ekko,1,7
+baronnashor,Malzahar,4,1
+baronnashor,Alune,4,2
+bodyguard6jax,Vi,1,1
+bodyguard6jax,Nasus,1,2
+bodyguard6jax,Kennen,1,3
+bodyguard6jax,Leona,1,4
+bodyguard6jax,K'Sante,1,5
+bodyguard6jax,Lillia,1,6
+bodyguard6jax,Jax,1,7
+bodyguard6jax,Seraphine,4,1
+slayerviego,Briar,1,1
+slayerviego,Yone,1,2
+slayerviego,Amumu,1,4
+slayerviego,Kayn,1,6
+slayerviego,Camille,1,7
+slayerviego,Yasuo,2,1
+slayerviego,Viego,2,7
+annieashereroll,Taric,1,2
+annieashereroll,Annie,1,3
+annieashereroll,Zac,1,4
+annieashereroll,Yorick,1,5
+annieashereroll,Ashe,4,1
+annieashereroll,Lulu,4,2
+annieashereroll,Syndra,4,6
+annieashereroll,Ziggs,4,7
+dravenkaisareroll,Braum,1,3
+dravenkaisareroll,Yorick,1,4
+dravenkaisareroll,Gragas,1,5
+dravenkaisareroll,Olaf,1,6
+dravenkaisareroll,Draven,4,1
+dravenkaisareroll,Gnar,4,6
+dravenkaisareroll,Kai'Sa,4,7
+juggernautvayne,Yorick,1,2
+juggernautvayne,Olaf,1,3
+juggernautvayne,Zac,1,4
+juggernautvayne,Taric,1,5
+juggernautvayne,Pyke,1,7
+juggernautvayne,Graves,2,5
+juggernautvayne,Vayne,4,1
+juggernautvayne,Twisted Fate,4,2
+juggernautvayne,Gnar,4,6
+swiftstrikerkayle,Olaf,1,2
+swiftstrikerkayle,Yorick,1,3
+swiftstrikerkayle,Galio,1,4
+swiftstrikerkayle,Swain,1,5
+swiftstrikerkayle,Locke,2,7
+swiftstrikerkayle,Kayle,4,1
+swiftstrikerkayle,Mel,4,2
+swiftstrikerkayle,Bard,4,6
+ahrialune,Garen,1,2
+ahrialune,Leona,1,3
+ahrialune,K'Sante,1,4
+ahrialune,Yone,1,5
+ahrialune,Viego,1,6
+ahrialune,Ahri,4,1
+ahrialune,Alune,4,2
+ahrialune,Malzahar,4,7
+classicaljhin,Nasus,1,2
+classicaljhin,Thresh,1,3
+classicaljhin,Galio,1,4
+classicaljhin,K'Sante,1,5
+classicaljhin,Vladimir,1,6
+classicaljhin,Jhin,4,1
+classicaljhin,Mel,4,2
+classicaljhin,Lucian,4,6
+rockaurora,Alistar,1,3
+rockaurora,Galio,1,4
+rockaurora,Swain,1,5
+rockaurora,Pyke,1,7
+rockaurora,Locke,2,6
+rockaurora,Aurora,4,1
+rockaurora,Mel,4,2
+rockaurora,Bard,4,6
+qiyanaevelynn,Kennen,1,2
+qiyanaevelynn,Ekko,1,3
+qiyanaevelynn,Gragas,1,4
+qiyanaevelynn,Leona,1,5
+qiyanaevelynn,Qiyana,1,6
+qiyanaevelynn,Pyke,1,7
+qiyanaevelynn,Graves,2,5
+qiyanaevelynn,Evelynn,2,7
+qiyanaevelynn,Aurora,4,1
+trickshotvayne,Braum,1,2
+trickshotvayne,Olaf,1,3
+trickshotvayne,Zac,1,4
+trickshotvayne,Yorick,1,5
+trickshotvayne,Pyke,1,7
+trickshotvayne,Vayne,4,1
+trickshotvayne,Draven,4,2
+trickshotvayne,Twisted Fate,4,3
+trickshotvayne,Gnar,4,6
+jazzjinx,Shyvana,1,2
+jazzjinx,Braum,1,3
+jazzjinx,Galio,1,4
+jazzjinx,Annie,1,5
+jazzjinx,Jinx,4,1
+jazzjinx,Yuumi,4,2
+jazzjinx,Mel,4,3
+jazzjinx,Lucian,4,6
+prodigyreroll,Braum,1,3
+prodigyreroll,Ekko,1,4
+prodigyreroll,Leona,1,5
+prodigyreroll,Malzahar,4,1
+prodigyreroll,Alune,4,2
+prodigyreroll,Lux,4,3
+prodigyreroll,Neeko,4,6
+hyperpopreroll,Kobuko,1,3
+hyperpopreroll,Swain,1,4
+hyperpopreroll,Garen,1,5
+hyperpopreroll,Ziggs,4,1
+hyperpopreroll,Seraphine,4,2
+hyperpopreroll,Lulu,4,3
+hyperpopreroll,Tristana,4,6
+hyperpopreroll,Teemo,4,7
+swiftstrikerrenekton,Galio,1,2
+swiftstrikerrenekton,K'Sante,1,3
+swiftstrikerrenekton,Renekton,1,4
+swiftstrikerrenekton,Zac,1,5
+swiftstrikerrenekton,Vi,1,6
+swiftstrikerrenekton,Jax,1,7
+swiftstrikerrenekton,Ashe,4,1
+swiftstrikerrenekton,Bard,4,6
+swiftstrikerbard,Jax,1,1
+swiftstrikerbard,Galio,1,2
+swiftstrikerbard,Amumu,1,4
+swiftstrikerbard,Swain,1,6
+swiftstrikerbard,K'Sante,1,7
+swiftstrikerbard,Bard,4,1
+swiftstrikerbard,Mel,4,2
+swiftstrikerbard,Lucian,4,6
+heavenscalexayah,Wukong,1,3
+heavenscalexayah,K'Sante,1,4
+heavenscalexayah,Leona,1,5
+heavenscalexayah,Lee Sin,1,6
+heavenscalexayah,Xayah,4,1
+heavenscalexayah,Alune,4,2
+heavenscalexayah,Janna,4,3
+heavenscalexayah,Jinx,4,7
+kdaneekoreroll,Ekko,1,2
+kdaneekoreroll,Lillia,1,3
+kdaneekoreroll,Gragas,1,4
+kdaneekoreroll,Leona,1,5
+kdaneekoreroll,Akali,1,7
+kdaneekoreroll,Evelynn,2,1
+kdaneekoreroll,Seraphine,4,1
+kdaneekoreroll,Neeko,4,2
+jazzyuumi,Illaoi,1,2
+jazzyuumi,Garen,1,3
+jazzyuumi,Galio,1,4
+jazzyuumi,Leona,1,5
+jazzyuumi,K'Sante,1,6
+jazzyuumi,Yuumi,4,1
+jazzyuumi,Ahri,4,2
+jazzyuumi,Lucian,4,6

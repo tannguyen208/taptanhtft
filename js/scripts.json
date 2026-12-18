@@ -1,0 +1,21 @@
+[
+ "js/home.js",
+ "js/pages/00-core.js",
+ "js/pages/10-champions.js",
+ "js/pages/20-traits.js",
+ "js/pages/30-items.js",
+ "js/pages/40-augments.js",
+ "js/pages/50-tools.js",
+ "js/pages/60-model.js",
+ "js/pages/70-analysis.js",
+ "js/pages/75-shop.js",
+ "js/pages/80-flex.js",
+ "js/pages/85-comp-traits.js",
+ "js/pages/86-stars.js",
+ "js/pages/87-plan.js",
+ "js/pages/88-champ-tip.js",
+ "js/pages/89-extra.js",
+ "js/pages/89-learn.js",
+ "js/pages/89-coach.js",
+ "js/pages/90-nav.js"
+]

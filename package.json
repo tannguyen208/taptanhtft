@@ -1,0 +1,24 @@
+{
+  "name": "leo-rank-dtcl",
+  "private": true,
+  "type": "module",
+  "description": "Trang hướng dẫn ĐTCL tĩnh. Mã nguồn trang ở index.html, css/, js/, db/; công cụ Node ở tools/ (không xuất bản).",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node tools/serve.mjs",
+    "sync": "node tools/sync.mjs",
+    "sync:offline": "node tools/sync.mjs --offline",
+    "build:data": "node tools/build.mjs && node tools/db.mjs game",
+    "db": "node tools/db.mjs",
+    "fmt": "node tools/db.mjs fmt",
+    "check": "node tools/check.mjs && node tools/check.mjs --dupes && node tools/check.mjs --sources",
+    "check:traits": "node tools/check.mjs --traits",
+    "vendor": "node tools/vendor.mjs"
+  },
+  "dependencies": {
+    "@aon-format/aon": "0.1.0-alpha.5"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}
