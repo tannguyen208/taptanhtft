@@ -1,0 +1,356 @@
+lessons: @table(10) id,no=seq(1,1),title,rank,sum
+van-dau,Một ván đấu diễn ra thế nào,sat-dong,"Nắm lịch các vòng để biết lúc nào nhận lõi, lúc nào đi chợ và lúc nào trận đấu bắt đầu mất nhiều máu."
+kinh-te,Vàng và kinh tế,sat-dong,"Vàng sinh vàng: giữ mốc 10, 20, 30, 40, 50 để có lãi, và chọn hẳn chuỗi thắng hoặc chuỗi thua."
+len-cap,Lên cấp và roll đúng lúc,bac-vang,"Cấp càng cao, cửa hàng càng ra tướng đắt. Lên cấp theo lịch, roll mạnh một lần ở đúng mốc thay vì roll lẻ tẻ."
+trang-bi,"Trang bị: ghép sớm, dồn đúng người",bac-vang,"Đồ hoàn chỉnh mạnh hơn mảnh đồ nằm trên hàng chờ. Ghép sớm cho tướng tạm, rồi chuyển cho carry thật."
+loi,Chọn lõi nâng cấp,bac-vang,"Lõi tốt là lõi hợp với ván đang chơi, không phải lõi mạnh nhất trên giấy."
+doi-hinh,Chọn đội và đổi hướng,bach-kim,"Có 2–3 đội tủ khác kiểu đồ, chọn theo mảnh đồ đầu ván, và đổi hướng ở giai đoạn 3 nếu bị tranh."
+vi-tri,Xếp vị trí,bach-kim,"Tướng đỡ đòn ở trước, carry ở góc sau. Trước trận quan trọng, xem đối thủ để xoay vị trí."
+doc-sanh,Đọc sảnh và tranh tướng,kim-cuong,"Biết ai đang chơi gì để không tranh chung tướng, và biết mình sắp gặp ai để xếp đội."
+mau-cuoi,Máu và cuối trận,kim-cuong,"Máu là tài nguyên: nhiều máu thì được tham lãi, ít máu thì tiêu để sống. Cuối trận, mục tiêu là top 4 trước rồi mới tới hạng nhất."
+sau-tran,Tự xem lại sau mỗi ván,cao-thu,Mỗi ván ghi một quyết định sai. Lặp lại lỗi là thứ khiến bạn mắc kẹt ở một rank.
+lesson_parts: @table(89) lesson,kind,text
+van-dau,why,"Mọi quyết định (lên cấp, roll, giữ vàng) đều gắn với một mốc vòng. Không biết lịch thì luôn làm chậm hoặc sớm một nhịp."
+van-dau,how,"Mỗi giai đoạn có 7 vòng. Giai đoạn 1 đánh lính, từ giai đoạn 2 phần lớn là đấu người chơi."
+van-dau,how,Vòng 4 mỗi giai đoạn là băng chuyền (đi chợ): người ít máu chọn trước.
+van-dau,how,"Lõi nâng cấp xuất hiện ở 2-1, 3-2 và 4-2. Lõi đầu nghiêng về kinh tế hoặc đồ, lõi sau định hướng đội cuối."
+van-dau,how,"Vòng 7 là vòng quái: đánh thắng để nhặt đồ và vàng. Từ giai đoạn 5 vòng này thành quái lớn, khó hơn."
+van-dau,how,"Máu mất khi thua tăng dần theo giai đoạn: thua ở giai đoạn 2 rất nhẹ, thua ở giai đoạn 5 trở đi rất đau."
+van-dau,bad,Đi chợ chọn tướng đẹp thay vì mảnh đồ cần.
+van-dau,bad,Quên rằng giai đoạn 2 thua nhẹ nên vội tiêu vàng để thắng.
+van-dau,drill,"Ván tới, mỗi khi sang giai đoạn mới hãy tự nói: vòng này có lõi không, vòng mấy đi chợ, mình định lên cấp lúc nào."
+kinh-te,why,"Người giữ 50 vàng từ giai đoạn 3 nhận thêm 5 vàng mỗi vòng, tức cả một lượt roll miễn phí. Sau 10 vòng là chênh nhau hơn 50 vàng."
+kinh-te,how,Mỗi vòng ai cũng nhận vàng cơ bản; thắng trận người chơi được thêm 1 vàng.
+kinh-te,how,"Lãi: mỗi 10 vàng đang giữ cho thêm 1 vàng, tối đa 5 vàng khi giữ từ 50."
+kinh-te,how,Chuỗi thắng hoặc chuỗi thua từ 3 trận trở lên cho thêm vàng (bảng bên dưới). Chuỗi thua cũng đáng tiền như chuỗi thắng.
+kinh-te,how,Chỉ tiêu phần vàng vượt mốc chục gần nhất. Ví dụ có 34 vàng thì tiêu tối đa 4.
+kinh-te,how,"Bán tướng 1 sao được trả lại đúng giá mua, nên giữ cặp tướng trên hàng chờ không mất gì."
+kinh-te,bad,Roll lặt vặt mỗi vòng vài vàng ở giai đoạn 2–3: mất lãi mà đội không mạnh hơn bao nhiêu.
+kinh-te,bad,Thắng 2 thua 1 xen kẽ: không có vàng chuỗi bên nào.
+kinh-te,drill,"Ván tới, giữ đủ 50 vàng trước 4-1 (trừ khi máu dưới 50). Ghi lại số vàng ở 3-2 và 4-1."
+len-cap,why,"Ở cấp 8, tỉ lệ ra tướng 4 vàng cao gấp ba so với cấp 7. Roll sai cấp là trả tiền cho những ô cửa hàng không có tướng bạn cần."
+len-cap,how,Mua kinh nghiệm: 4 vàng được 4 kinh nghiệm; mỗi vòng tự nhận thêm 2 kinh nghiệm. Đổi cửa hàng tốn 2 vàng.
+len-cap,how,"Đội lên cấp: cấp 4 ở 2-1, cấp 5 ở 2-5, cấp 6 ở 3-2, cấp 7 ở 4-1, cấp 8 ở 4-2 rồi roll mạnh để có đội cuối."
+len-cap,how,"Đội reroll: dừng ở cấp mà tướng 3 sao của bạn ra nhiều nhất (tướng 1 vàng ở cấp 5, tướng 2 vàng ở cấp 6, tướng 3 vàng ở cấp 7), roll chậm trên mốc 50 vàng."
+len-cap,how,Roll chậm: chỉ roll phần vàng trên 50 mỗi vòng. Roll mạnh: tiêu xuống còn khoảng 10–20 vàng một lần để ổn định.
+len-cap,how,"Máu dưới 40 thì bỏ lịch, roll ngay để giữ máu."
+len-cap,bad,Lên cấp 8 nhưng không còn vàng để roll.
+len-cap,bad,"Đội reroll mà lên cấp quá cao, làm giảm tỉ lệ ra tướng rẻ."
+len-cap,drill,"Chọn một đội Lên cấp 8 và một đội Reroll ở tab Đội hình, chơi mỗi đội 3 ván đúng lịch cấp của nó."
+trang-bi,why,Một món hoàn chỉnh ở giai đoạn 2 giúp thắng chuỗi và giữ máu. Mảnh đồ giữ đến giai đoạn 4 là sức mạnh bỏ không suốt 10 vòng.
+trang-bi,how,Mỗi món được ghép từ 2 mảnh. Xem bảng ghép ở trang Trang bị để biết mảnh nào đi với mảnh nào.
+trang-bi,how,"Chia đồ theo vai trò: carry đánh thường cần đồ vật lý/tốc đánh, carry phép cần đồ phép/năng lượng, tướng đỡ đòn cần giáp, kháng phép, máu."
+trang-bi,how,Đồ của carry có thể đưa cho tướng tạm cùng kiểu (một xạ thủ khác) nếu bạn đã biết sẽ chuyển đồ cho ai: bán tướng tạm là đồ về hàng chờ. Không có đường chuyển rõ thì giữ đồ ở tướng sẽ ở lại tới cuối ván.
+trang-bi,how,Dồn 3 món cho một carry chính và 2–3 món cho một tướng đỡ đòn chính; đừng rải mỗi tướng một món.
+trang-bi,how,"Chọn đội theo mảnh đồ có sẵn: nhiều Kiếm và Cung thì đội vật lý, nhiều Gậy và Nước Mắt thì đội phép."
+trang-bi,bad,Giữ mảnh để chờ đúng món tốt nhất cho tướng chưa có.
+trang-bi,bad,Cho đồ đỡ đòn vào carry hoặc đồ sát thương vào tướng đỡ đòn.
+trang-bi,drill,"Ván tới, ghép ít nhất 2 món hoàn chỉnh trước 3-2."
+loi,why,Một lõi hợp hướng có thể bằng cả một tướng 4 vàng; một lõi lệch hướng có thể bắt bạn đổi đội giữa chừng.
+loi,how,"Lõi 2-1: nếu chưa rõ hướng, ưu tiên lõi kinh tế hoặc lõi cho đồ/mảnh đồ vì hợp mọi đội."
+loi,how,"Lõi 3-2: đã biết đội nào, chọn lõi tăng tộc hệ hoặc tăng sức mạnh carry của đội đó."
+loi,how,"Lõi 4-2: chọn lõi giúp đội cuối mạnh ngay (chiến đấu) hơn là lõi kinh tế, vì ván sắp kết thúc."
+loi,how,Mỗi ô lõi có nút đổi một lần: đừng ngại bấm đổi nếu lựa chọn lệch hướng.
+loi,how,"Lõi tộc hệ (Ấn, Trái Tim) cho thêm mốc tộc hệ: đếm xem có kích thêm được mốc nào không trước khi chọn."
+loi,bad,Chọn lõi tộc hệ cho một đội mình chưa có tướng nào.
+loi,bad,Chọn lõi kinh tế ở 4-2 khi đang ít máu.
+loi,drill,"Mở trang Lõi nâng cấp, lọc theo tộc hệ của đội tủ và ghi nhớ 3 lõi hợp nhất."
+doi-hinh,why,"Ép một đội mỗi ván sẽ gặp lúc bị 2–3 người tranh cùng tướng, lúc đó gần như chắc về cuối bảng."
+doi-hinh,how,"Học kỹ 1 đội Dễ chơi trước, rồi thêm 1 đội dùng đồ vật lý và 1 đội dùng đồ phép."
+doi-hinh,how,"Đầu ván chơi tướng mạnh nhất mình có, chưa cần đúng đội. Quyết định hướng vào khoảng 3-2."
+doi-hinh,how,"Dấu hiệu nên đổi: cửa hàng hiếm ra carry, có người khác đang giữ nhiều bản carry đó, hoặc lõi/đồ nghiêng về đội khác."
+doi-hinh,how,"Đổi hướng dễ nhất là sang đội dùng cùng loại đồ: chỉ cần thay tướng, giữ nguyên đồ."
+doi-hinh,how,"Đội gắn nhãn Dễ chơi trên trang thường ít phụ thuộc tướng 3 sao, hợp để luyện."
+doi-hinh,bad,Bám đội đang mạnh nhất meta dù cả sảnh cùng chơi.
+doi-hinh,bad,Đổi hướng quá muộn ở giai đoạn 5 khi đã hết vàng.
+doi-hinh,drill,"Chọn 3 đội tủ trên tab Đội hình (1 dễ, 1 vật lý, 1 phép). Mở Phân tích để xem điểm mạnh yếu từng đội."
+vi-tri,why,"Cùng một đội, xếp sai có thể thua đội yếu hơn: carry bị sát thủ nhảy vào hoặc bị móc kéo chết trước khi kịp đánh."
+vi-tri,how,"Hàng đầu: tướng nhiều máu, giáp. Hàng sau cùng: carry đánh xa và tướng hỗ trợ."
+vi-tri,how,"Carry chính đứng ở góc hàng cuối, tướng đỡ đòn chính đứng cùng phía để bảo vệ."
+vi-tri,how,Gặp đối thủ có sát thủ nhảy vào hàng sau: dời carry ra một ô vào giữa và đặt một tướng đỡ đòn ở góc làm mồi.
+vi-tri,how,"Gặp đối thủ có sát thương lan (phép diện rộng): giãn đội ra, đừng đứng thành cụm."
+vi-tri,how,Mỗi thẻ đội trên trang có mục Cách xếp; bấm "Mở trong Xếp đội" để tự chỉnh và lưu link.
+vi-tri,bad,Để carry đứng giữa hàng đầu.
+vi-tri,bad,Không bao giờ xem bàn đối thủ trước trận.
+vi-tri,drill,"Ván tới, trước mỗi trận từ giai đoạn 4, bấm xem bàn của đối thủ sắp gặp và dời ít nhất một tướng."
+doc-sanh,why,Mỗi tướng chỉ có số bản giới hạn dùng chung cho cả 8 người. Hai người cùng gom thì cả hai đều khó lên 3 sao.
+doc-sanh,how,"Đầu giai đoạn 3 và 4, lướt bàn của 7 người còn lại: ai đang giữ carry giống mình, ai mạnh nhất."
+doc-sanh,how,"Bể tướng giới hạn theo giá (xem bảng Số tướng theo giá): tướng rẻ nhiều bản, tướng 4–5 vàng rất ít."
+doc-sanh,how,Đội reroll mà có người khác cũng reroll cùng tướng thì gần như phải đổi.
+doc-sanh,how,Thấy người mạnh nhất sảnh dùng carry vật lý thì cân nhắc đồ chống chịu tương ứng cho tướng đỡ đòn.
+doc-sanh,how,"Khi dư ô hàng chờ, giữ một bản tướng mà đối thủ đang cần để làm chậm họ."
+doc-sanh,bad,Chỉ nhìn bàn mình cả ván.
+doc-sanh,bad,Reroll cùng tướng với 2 người khác.
+doc-sanh,drill,"Ván tới, ở 3-1 và 4-1 ghi ra carry của mỗi người trong sảnh."
+mau-cuoi,why,"Hạng 4 vẫn được cộng điểm, hạng 5 bị trừ. Biết lúc nào an toàn để tham và lúc nào phải chốt là khác biệt lớn ở rank cao."
+mau-cuoi,how,"Trên 60 máu: được giữ lãi, lên cấp chậm hơn một chút để có đội cuối mạnh hơn."
+mau-cuoi,how,"Từ 40 đến 60 máu: theo lịch chuẩn, roll mạnh ở 4-2."
+mau-cuoi,how,"Dưới 40 máu: roll ngay để ổn định, bỏ ý định lên cấp 9."
+mau-cuoi,how,Dùng mục Tính máu ở trang Kiến thức nền để biết còn trụ được mấy trận.
+mau-cuoi,how,"Khi còn 4–5 người, chơi đội mạnh nhất có thể mỗi vòng; khi đã chắc top 4, mới tham lên cấp 9 hoặc tướng 3 sao để tranh hạng nhất."
+mau-cuoi,bad,Bị loại khi còn 40 vàng trong túi.
+mau-cuoi,bad,Lên cấp 9 khi đang 25 máu.
+mau-cuoi,drill,"Ván tới, ghi máu của mình ở 3-1, 4-1, 5-1 và so với lịch máu trong bài."
+sau-tran,why,"Người leo nhanh không phải người chơi nhiều nhất, mà là người sửa lỗi nhanh nhất."
+sau-tran,how,"Sau ván, trả lời 5 câu: vàng ở 4-1 là bao nhiêu? Lên cấp 8 lúc nào? Có bị tranh tướng không? Thua trận nào đáng lẽ thắng? Đồ có dồn đúng người không?"
+sau-tran,how,"Chọn đúng một lỗi để sửa ở ván sau, đừng sửa nhiều thứ cùng lúc."
+sau-tran,how,"Sau mỗi 10 ván, xem đội nào cho thứ hạng tốt nhất với bạn và giữ nó làm đội tủ."
+sau-tran,how,"Khi meta đổi (bản mới), xem lại tab Đội hình và mục Meta trước khi chơi."
+sau-tran,bad,Đổ lỗi cho may rủi cửa hàng mà không xem lại vàng và cấp.
+sau-tran,bad,Học quá nhiều đội cùng lúc.
+sau-tran,drill,"Lập một ghi chú: mỗi ván 1 dòng gồm đội, hạng, lỗi lớn nhất. Đọc lại sau 10 ván."
+lesson_links: @table(19) lesson,href,label
+van-dau,"#basics",Kiến thức nền
+van-dau,"#encounter",Encounter đầu trận
+kinh-te,"#cong-cu",Công cụ tính
+kinh-te,"#basics",Mốc lãi
+len-cap,"#cua-hang",Tỉ lệ cửa hàng
+len-cap,"#basics",Nhịp lên cấp
+trang-bi,"#trang-bi",Bảng ghép trang bị
+trang-bi,"#comps",Đồ theo từng đội
+loi,"#loi",Lõi nâng cấp
+doi-hinh,"#comps",Đội hình theo bậc
+doi-hinh,"#phan-tich",Phân tích đội
+doi-hinh,"#flex",Đội Flex
+vi-tri,"#xep-doi",Xếp đội
+vi-tri,"#comps",Sơ đồ từng đội
+doc-sanh,"#meta",Tướng có trong nhiều đội mẫu
+doc-sanh,"#basics",Số tướng theo giá
+mau-cuoi,"#basics",Tính máu
+mau-cuoi,"#cong-cu",Công cụ tính
+sau-tran,"#rank",Mẹo theo rank
+quiz: @table(20) id,lesson,q,why
+van-dau-1,van-dau,Lõi nâng cấp thường xuất hiện ở các vòng nào?,"Ba lần chọn lõi ở 2-1, 3-2, 4-2; vòng 4 là đi chợ, vòng 7 là vòng quái."
+van-dau-2,van-dau,Vì sao thua liên tục ở giai đoạn 2 chưa đáng lo?,"Thua vẫn mất máu nhưng rất ít. Sát thương tăng mạnh từ giai đoạn 4–5, lúc đó mới cần đội mạnh."
+kinh-te-1,kinh-te,"Đang có 47 vàng, bạn muốn roll. Cách tiêu hợp lý nhất?","Chỉ tiêu phần vượt mốc chục. Riêng khi máu thấp thì vàng trong túi không còn giá trị, phải tiêu để sống."
+kinh-te-2,kinh-te,"Bạn đã thua 3 trận liên tiếp ở giai đoạn 2, đội yếu. Nên làm gì?","Thua ở giai đoạn 2 mất ít máu, chuỗi thua cho thêm vàng và lượt chọn sớm ở băng chuyền."
+len-cap-1,len-cap,Đội Reroll quanh tướng 1 vàng nên roll ở cấp mấy?,Ở cấp 5 tỉ lệ ra tướng 1 vàng còn cao; lên cấp nữa thì cửa hàng chen tướng đắt.
+len-cap-2,len-cap,"Bạn ở 4-2, cấp 7, còn thiếu 12 kinh nghiệm để lên 8, có 60 vàng, máu 55. Đội lên cấp nên làm gì?",4-2 là mốc lên cấp 8 và roll để có tướng 4 vàng 2 sao trước khi sát thương tăng.
+trang-bi-1,trang-bi,Ở 2-5 bạn có Kiếm và Cung nhưng chưa có carry. Nên làm gì?,Đồ hoàn chỉnh sớm giúp giữ máu và chuỗi; tháo đồ khỏi tướng tạm bằng cách bán tướng hoặc dùng đồ tháo.
+trang-bi-2,trang-bi,Tướng nào nên cầm Giáp Máu Warmog?,Đồ máu và giáp phát huy ở tướng chịu đòn đầu tiên.
+loi-1,loi,Ở 2-1 bạn chưa biết chơi đội nào. Lõi nào an toàn nhất?,"Lõi chung dùng được cho mọi hướng, giữ lựa chọn mở."
+loi-2,loi,"Ở 4-2, máu 35, nên ưu tiên loại lõi nào?",Ít máu thì cần mạnh ngay để sống qua giai đoạn 4–5.
+doi-hinh-1,doi-hinh,Ở 3-2 bạn thấy 2 người khác cũng gom carry của mình. Nên làm gì?,Ba người tranh một tướng thì ai cũng thiếu bản. Đổi sang đội cùng kiểu đồ là mất ít nhất.
+doi-hinh-2,doi-hinh,Mảnh đồ đầu ván toàn Gậy Quá Khổ và Nước Mắt. Hợp với đội nào?,Gậy và Nước Mắt ghép ra đồ phép và đồ năng lượng.
+vi-tri-1,vi-tri,Đối thủ có nhiều sát thủ nhảy vào hàng sau. Cách xếp tốt?,Sát thủ thường nhảy vào góc sau; đặt mồi ở đó để carry an toàn hơn.
+vi-tri-2,vi-tri,Carry đánh xa nên đứng ở đâu khi không có gì đặc biệt?,"Góc hàng cuối là xa địch nhất, ít bị nhắm tới."
+doc-sanh-1,doc-sanh,Vì sao reroll cùng tướng với người khác rất tệ?,Số bản mỗi tướng dùng chung cho cả sảnh; người thứ hai làm giảm tỉ lệ ra của bạn.
+doc-sanh-2,doc-sanh,Lúc nào nên lướt bàn đối thủ?,Đó là các mốc chọn hướng và chuẩn bị đội cuối.
+mau-cuoi-1,mau-cuoi,"Còn 30 máu ở 4-5, có 50 vàng, đội chưa ổn. Nên làm gì?",Với 30 máu chỉ còn vài trận thua là bị loại; vàng phải đổi thành sức mạnh ngay.
+mau-cuoi-2,mau-cuoi,Vì sao hạng 4 quan trọng hơn người mới nghĩ?,Leo rank là giữ top 4 đều; hạng nhất là phần thưởng thêm.
+sau-tran-1,sau-tran,"Sau một ván về hạng 7, nên làm gì?",Một lỗi rõ ràng mỗi ván giúp tiến bộ đều.
+sau-tran-2,sau-tran,Mỗi ván nên tập sửa bao nhiêu lỗi?,Tập trung một lỗi thì dễ nhớ và dễ đo.
+quiz_opts: @table(60) quiz,i,text,ok
+van-dau-1,1,"2-1, 3-2, 4-2",true
+van-dau-1,2,"1-3, 2-4, 3-4",false
+van-dau-1,3,"2-7, 3-7, 4-7",false
+van-dau-2,1,Vì sát thương thua ở giai đoạn đầu rất thấp,true
+van-dau-2,2,Vì giai đoạn 2 không mất máu,false
+van-dau-2,3,Vì thua sẽ được hồi máu,false
+kinh-te-1,1,"Tiêu 7 vàng, giữ 40 để vẫn có 4 lãi",true
+kinh-te-1,2,Tiêu hết để đội mạnh ngay,false
+kinh-te-1,3,"Không tiêu gì, kể cả khi máu còn 20",false
+kinh-te-2,1,"Giữ chuỗi thua, gom vàng và lãi",true
+kinh-te-2,2,Tiêu hết vàng để thắng 1 trận,false
+kinh-te-2,3,Bán hết tướng,false
+len-cap-1,1,Cấp 5,true
+len-cap-1,2,Cấp 8,false
+len-cap-1,3,Cấp 9,false
+len-cap-2,1,Lên cấp 8 rồi roll mạnh,true
+len-cap-2,2,Giữ 60 vàng chờ giai đoạn 5,false
+len-cap-2,3,Roll hết ở cấp 7,false
+trang-bi-1,1,Ghép luôn và cho một tướng đánh thường tạm cầm,true
+trang-bi-1,2,Giữ đến khi có carry ở giai đoạn 4,false
+trang-bi-1,3,Bán mảnh đồ,false
+trang-bi-2,1,Tướng đỡ đòn hàng đầu,true
+trang-bi-2,2,Carry đánh xa,false
+trang-bi-2,3,Tướng hỗ trợ hàng sau,false
+loi-1,1,Lõi cho thêm mảnh đồ hoặc vàng,true
+loi-1,2,Lõi Ấn của một tộc hiếm,false
+loi-1,3,Lõi chỉ mạnh với tướng 5 vàng,false
+loi-2,1,Lõi tăng sức mạnh đội ngay,true
+loi-2,2,Lõi cho lãi về sau,false
+loi-2,3,Lõi cho kinh nghiệm,false
+doi-hinh-1,1,Chuyển sang đội khác dùng cùng loại đồ,true
+doi-hinh-1,2,Roll hết vàng để tranh trước,false
+doi-hinh-1,3,Bán đồ,false
+doi-hinh-2,1,Đội carry phép,true
+doi-hinh-2,2,Đội xạ thủ chí mạng,false
+doi-hinh-2,3,Đội đấu sĩ hút máu,false
+vi-tri-1,1,"Dời carry vào trong, đặt tướng chịu đòn ở góc",true
+vi-tri-1,2,Đặt carry ở góc như bình thường,false
+vi-tri-1,3,Đưa carry lên hàng đầu,false
+vi-tri-2,1,Góc hàng cuối,true
+vi-tri-2,2,Giữa hàng đầu,false
+vi-tri-2,3,Hàng 2 giữa,false
+doc-sanh-1,1,"Bể tướng có giới hạn, hai người chia nhau số bản",true
+doc-sanh-1,2,Vì game cấm hai người cùng tướng,false
+doc-sanh-1,3,Vì tướng sẽ yếu đi,false
+doc-sanh-2,1,"Đầu giai đoạn 3 và 4, và trước trận quan trọng",true
+doc-sanh-2,2,Chỉ khi đã bị loại,false
+doc-sanh-2,3,Không cần,false
+mau-cuoi-1,1,Roll để ổn định đội ngay,true
+mau-cuoi-1,2,Giữ 50 vàng để có lãi,false
+mau-cuoi-1,3,Lên cấp 9,false
+mau-cuoi-2,1,"Top 4 vẫn được cộng điểm, hạng 5 trở xuống bị trừ",true
+mau-cuoi-2,2,Hạng 4 được nhiều điểm nhất,false
+mau-cuoi-2,3,Hạng 4 không được gì,false
+sau-tran-1,1,Tìm một lỗi cụ thể và sửa ở ván sau,true
+sau-tran-1,2,Chơi ngay ván khác với đội khác,false
+sau-tran-1,3,Đổ lỗi cho cửa hàng,false
+sau-tran-2,1,Một,true
+sau-tran-2,2,Năm,false
+sau-tran-2,3,Tất cả,false
+glossary: @table(26) term,en,text,href
+Roll,reroll,Đổi cửa hàng (2 vàng) để tìm tướng mới.,"#cua-hang"
+Roll mạnh,roll down,"Tiêu phần lớn vàng một lần để tìm tướng 2 sao, thường ở cấp 8 (4-2).","#hoc/len-cap"
+Roll chậm,slow roll,"Mỗi vòng chỉ roll phần vàng trên mốc 50, giữ lãi tối đa.","#hoc/len-cap"
+Reroll (đội),reroll comp,"Đội dựa trên tướng rẻ lên 3 sao, dừng ở cấp thấp để roll.","#comps"
+Lên cấp nhanh,fast 8 / fast 9,"Dồn vàng mua kinh nghiệm để lên cấp 8–9 sớm, lấy tướng 4–5 vàng.","#hoc/len-cap"
+Lãi,interest,"Mỗi 10 vàng đang giữ cho thêm 1 vàng mỗi vòng, tối đa 5.","#hoc/kinh-te"
+Chuỗi thắng / thua,win / loss streak,Thắng hoặc thua liên tiếp từ 3 trận cho thêm vàng.,"#hoc/kinh-te"
+Kinh tế,econ,Cách giữ và tiêu vàng sao cho có lãi mà vẫn đủ mạnh.,"#hoc/kinh-te"
+Băng chuyền / đi chợ,carousel,Vòng chọn chung một tướng kèm mảnh đồ; ít máu chọn trước.,"#hoc/van-dau"
+Lõi nâng cấp,augment,"Hiệu ứng chọn ở 2-1, 3-2, 4-2, giữ đến hết ván.","#loi"
+Carry,carry,"Tướng gây phần lớn sát thương, cầm đồ tốt nhất.","#comps"
+Đỡ đòn,tank / frontline,"Tướng nhiều máu đứng hàng đầu, chịu đòn cho carry.","#hoc/vi-tri"
+Đồ chuẩn,BIS (best in slot),Bộ 3 món tốt nhất cho một tướng.,"#trang-bi"
+Ghép sớm,slam,Ghép mảnh thành đồ ngay thay vì giữ chờ món tối ưu.,"#hoc/trang-bi"
+Mảnh đồ,component,Món cơ bản; hai mảnh ghép thành một món hoàn chỉnh.,"#trang-bi"
+Tranh tướng,contest,"Nhiều người cùng gom một tướng, làm giảm số bản còn lại.","#hoc/doc-sanh"
+Đổi hướng,pivot,"Chuyển sang đội khác giữa ván vì bị tranh hoặc theo đồ, lõi.","#hoc/doi-hinh"
+Đọc sảnh,scout,Xem bàn của đối thủ để biết họ chơi gì.,"#hoc/doc-sanh"
+Bể tướng,pool,Số bản mỗi tướng dùng chung cho cả 8 người.,"#basics"
+Mốc tộc hệ,breakpoint,"Số tướng cùng tộc hệ cần để kích hiệu ứng (2, 4, 6…).","#toc-he"
+Ấn,emblem,Món giúp một tướng có thêm tộc hệ.,"#toc-he"
+Ổn định,stabilize,"Tiêu vàng để đội đủ mạnh, ngừng mất máu.","#hoc/mau-cuoi"
+Top 4,top 4,Về hạng 1–4 được cộng điểm; hạng 5–8 bị trừ.,"#hoc/mau-cuoi"
+Tướng mở khoá,unlockable,Tướng chỉ vào cửa hàng của bạn sau khi đạt điều kiện riêng.,"#mo-khoa"
+Vòng quái,PvE round,"Vòng đánh lính hoặc quái để nhặt đồ, vàng.","#hoc/van-dau"
+Hàng chờ,bench,Chín ô dưới bàn cờ để giữ tướng chưa ra sân.,"#hoc/kinh-te"
+cases: @table(26) id,lesson,stage,level,gold,hp,streak,units,text,q,xp,kind
+th-chuoi-thua,kinh-te,2-3,4,18,90,-2,"Garen, Lillia, Kennen, Ziggs","Đội của bạn yếu hơn hầu hết sảnh, đã thua 2 trận. Cửa hàng không có cặp nào.",Làm gì với 18 vàng?,"",""
+th-moc-lai,kinh-te,3-5,6,52,72,2,"Jax, Nasus, Kennen, Leona, Lillia, Seraphine","Đội đang ổn, sắp hết thời gian mua. Cửa hàng không có tướng bạn cần. Lãi tính trên số vàng bạn còn giữ lúc vòng kết thúc.",Bạn muốn tiêu 4 vàng roll thử. Có nên không?,"",""
+th-roll-giu-mau,mau-cuoi,4-1,7,38,34,-3,"Galio, Leona, K'Sante, Mel, Lucian, Jinx, Yuumi","Đội đã thua 3 trận liên tiếp, máu còn 34. Carry chưa lên 2 sao. Lên cấp 8 còn thiếu 50 kinh nghiệm (52 vàng).",Nên làm gì?,10/60,""
+th-len-8,len-cap,4-2,7,64,66,1,"Zac, Yorick, Olaf, Gnar, Pyke, Graves, Vayne","Đội Lên cấp 8, máu khá, vừa nhận lõi 4-2. Còn thiếu 12 kinh nghiệm để lên 8 (3 lần mua, 12 vàng).",Kế hoạch đúng nhất?,48/60,""
+th-reroll-cham,len-cap,3-1,5,56,78,3,"Neeko, Lillia, Gragas, Seraphine, Leona","Bạn đi K/DA Neeko Reroll. Neeko 2 sao, Lillia 2 sao, đang thắng chuỗi.",Dùng 56 vàng thế nào?,"",""
+th-ghep-som,trang-bi,2-1,4,6,100,0,"Lucian, Kennen, Garen, Ziggs",Bạn có 2 mảnh đồ vật lý ghép được thành một món đánh thường. Carry thật chưa có.,Làm gì với 2 mảnh?,"",""
+th-chia-do,trang-bi,3-2,6,30,80,2,"Jax, Nasus, Leona, Kennen, Seraphine, Lillia",Bạn có 3 món hoàn chỉnh cho carry và 2 món đỡ đòn. Hiện mỗi tướng cầm 1 món.,Nên sắp xếp đồ thế nào?,"",""
+th-loi-21,loi,2-1,4,4,100,0,"Kayn, Ezreal, Lillia, Katarina","Đầu ván, chưa biết đi đội nào. Ba lõi: một lõi cho mảnh đồ, một Ấn của tộc hệ bạn chưa có tướng nào, một lõi chỉ mạnh với tướng 5 vàng.",Chọn lõi nào?,"",""
+th-loi-42,loi,4-2,7,26,32,-2,"Ahri, Garen, Leona, Alune, Yone, K'Sante, Viego","Máu 32, đội chưa ổn. Ba lõi: một lõi cho lãi về sau, một lõi tăng sức mạnh cả đội ngay, một lõi cho kinh nghiệm.",Chọn lõi nào?,"",""
+th-doi-huong,doi-hinh,3-2,7,42,70,0,"Jinx, Annie, Shyvana, Galio, Lucian, Braum","Bạn đã mở khoá Jinx và đang gom nó, nhưng thấy 2 người khác cũng có Jinx 2 sao. Đồ của bạn là đồ đánh thường vật lý.",Nên làm gì?,"",""
+th-reroll-tranh,doc-sanh,3-1,5,50,74,1,"Qiyana, Evelynn, Gragas, Ekko, Kennen","Bạn reroll Qiyana (tướng 2 vàng, 25 bản trong bể) và có 3 bản. Một người khác đã có 8 bản và cũng đang roll ở cấp 5.",Nên làm gì?,"",""
+th-sat-thu,vi-tri,4-3,8,30,55,0,"Vayne, Twisted Fate, Zac, Yorick, Olaf, Gnar, Pyke, Taric",Đối thủ sắp gặp có nhiều sát thủ nhảy vào hàng sau. Vayne đang đứng góc hàng cuối.,Xếp lại thế nào?,"",""
+th-lan,vi-tri,4-5,8,22,48,1,"Kayle, Yorick, Mel, Locke, Galio, Swain, Bard, Olaf",Đối thủ dùng carry phép gây sát thương lan rộng. Đội bạn đang đứng thành cụm.,Xếp lại thế nào?,"",""
+th-all-in,mau-cuoi,5-1,8,40,28,-1,"Ahri, Garen, Leona, Alune, Yone, K'Sante, Viego, Malzahar","Còn 5 người. Đội trung bình, máu 28.",Làm gì với 40 vàng?,"",""
+th-tham-nhat,mau-cuoi,5-5,8,60,62,3,"Zeri, Rell, Galio, Bard, Leona, K'Sante, Nunu & Willump, Twisted Fate","Chỉ còn 3 người: bạn 62 máu, hai người kia 12 và 15 máu.",Nên làm gì?,"",""
+th-cho,van-dau,3-4,6,20,42,-1,"Ahri, Garen, Leona, Syndra, Yone, K'Sante",Đi chợ. Bạn chơi carry phép và còn thiếu một mảnh Gậy. Có một tướng 3 vàng 2 sao đẹp nhưng mang mảnh giáp.,Chọn gì?,"",""
+th-smeech,doi-hinh,4-5,9,18,58,2,"Zeri, Rell, Galio, Bard, Leona, K'Sante, Nunu & Willump, Rakan","Cấp 9, đội đang kích 8 tộc hệ không độc nhất. Smeech cần 9.",Cách nhanh nhất để mở Smeech?,"",""
+th-ban-cho,kinh-te,3-1,6,32,76,1,"Jax, Nasus, Leona, Kennen, Seraphine, Lillia",Hàng chờ đầy 9 ô: vài cặp tướng của đội chính và nhiều tướng lẻ không dùng.,Nên làm gì?,"",""
+th-xem-lai,sau-tran,Sau trận,8,0,0,0,"","Bạn về hạng 6. Ghi lại: máu ở 4-1 còn 70 nhưng vàng chỉ có 12, đã roll lẻ nhiều lần ở giai đoạn 3 khi đội vẫn thắng; lên cấp 8 ở 4-5.",Lỗi chính cần sửa ở ván sau là gì?,"",""
+th-chuoi-thang,kinh-te,2-5,5,24,96,3,"Garen, Lillia, Kennen, Ziggs, Jax",Đang thắng 3 trận liên tiếp. Cửa hàng có một tướng giúp lên 2 sao ngay.,Có nên mua tướng đó (3 vàng) không?,"",""
+th-truoc-roll,len-cap,4-1,8,62,58,0,"Zac, Yorick, Olaf, Gnar, Pyke, Graves, Vayne, Taric",Bạn vừa lên cấp 8 và chuẩn bị roll mạnh. Hàng chờ có 4 tướng lẻ không thuộc đội và 2 mảnh đồ ghép được.,Chọn mọi việc nên làm trước khi bấm roll.,"",multi
+th-do-lech,trang-bi,3-5,7,30,64,-1,"Jinx, Annie, Shyvana, Galio, Lucian, Braum, Leona",Bạn đổi carry từ phép sang đánh thường. Annie đang ra sân cầm một món phép hoàn chỉnh. Hàng chờ có 2 mảnh kiếm và 1 mảnh cung.,Chọn mọi việc nên làm.,"",multi
+th-giu-chuoi,kinh-te,3-1,5,34,86,4,"Jax, Nasus, Kennen, Leona, Lillia",Đang thắng 4 trận liên tiếp. Đội mạnh hơn phần lớn sảnh nhưng không chênh nhiều.,Chọn mọi việc nên làm.,"",multi
+th-sap-loai,mau-cuoi,4-5,8,24,16,-2,"Ahri, Garen, Leona, Alune, Yone, K'Sante, Viego, Malzahar","Máu còn 16, đã thua 2 trận. Hàng chờ có một món đỡ đòn hoàn chỉnh chưa ai cầm.",Chọn mọi việc nên làm.,"",multi
+th-sanh-dong,doc-sanh,3-2,6,40,76,0,"Jax, Nasus, Kennen, Leona, Lillia, Seraphine","Xem bàn cả sảnh, bạn thấy 3 người khác cũng đang gom carry của bạn.",Chọn mọi việc nên làm.,"",multi
+th-sau-thua,sau-tran,Sau trận,8,0,0,0,"","Bạn về hạng 7. Ghi lại: lên cấp 8 đúng 4-2, roll hết 60 vàng, carry lên 2 sao. Nhưng thua liên tục vì đội đối thủ có nhiều sát thủ, carry luôn chết đầu trận; bạn không đổi vị trí lần nào.",Chọn mọi điều nên ghi vào nhật ký.,"",multi
+case_opts: @table(91) case,i,text,ok,note,half
+th-chuoi-thua,1,"Giữ vàng, chấp nhận thua tiếp để có chuỗi thua và lãi",true,"Thua ở giai đoạn 2 chỉ mất vài máu. Thua trận thứ 3 là bắt đầu có vàng chuỗi, giữ 10+ vàng còn có lãi.",false
+th-chuoi-thua,2,Roll hết 18 vàng để tìm tướng 2 sao,false,"Mất cả lãi lẫn chuỗi thua, mà đội giai đoạn 2 mạnh thêm chút ít cũng khó thắng chuỗi.",false
+th-chuoi-thua,3,Mua kinh nghiệm lên cấp 5 ngay,false,"Lên cấp sớm khi đội đang thua chỉ cắt ngang chuỗi thua nếu lỡ thắng, và mất mốc lãi 10.",false
+th-moc-lai,1,"Không, giữ trên 50 để nhận đủ 5 lãi",true,Còn 52 thì nhận 5 lãi; tiêu 4 còn 48 thì chỉ còn 4 lãi. Một lần roll ở đây gần như không làm đội mạnh hơn.,false
+th-moc-lai,2,"Có, 4 vàng không đáng kể",false,Xuống 48 là mất 1 lãi ở vòng này. Nếu đang có 49 và tiêu xuống 45 thì vẫn 4 lãi như cũ: mốc chục mới là thứ quyết định.,false
+th-moc-lai,3,Bán bớt tướng đang dùng để roll mà vẫn giữ 50,false,"Bán tướng đang ra sân làm đội yếu đi và có thể mất chuỗi thắng, đáng giá hơn một lần roll.",false
+th-roll-giu-mau,1,Roll ở cấp 7 tới khi đội ổn định,true,"Thiếu 50 kinh nghiệm thì lên cấp tốn gần hết 38 vàng mà vẫn chưa tới. Với 34 máu, vàng phải đổi thành sức mạnh ngay ở cấp 7.",false
+th-roll-giu-mau,2,Mua kinh nghiệm cho gần tới cấp 8 rồi mới roll,false,38 vàng không đủ lên cấp; mua dở dang là không còn gì để roll.,false
+th-roll-giu-mau,3,Giữ 38 vàng cho lãi,false,Máu thấp thì lãi không còn ý nghĩa: vàng trong túi khi bị loại là vàng bỏ phí.,false
+th-len-8,1,Lên cấp 8 (12 vàng) rồi roll xuống còn khoảng 10–20 vàng,true,"Lên cấp xong còn 52 vàng, đủ cho khoảng 16–20 lần roll ở cấp có tỉ lệ ra tướng 4 vàng cao hơn. Nếu còn thiếu 44 kinh nghiệm thì lên cấp tốn 44 vàng và chỉ còn 20: khi đó nên cân nhắc roll ở cấp 7 hoặc chờ thêm một vòng.",false
+th-len-8,2,Roll hết ở cấp 7,false,Chỉ thiếu 12 kinh nghiệm thì lên cấp rất rẻ; roll ở cấp 7 bỏ phí tỉ lệ ra tướng 4 vàng.,false
+th-len-8,3,Giữ vàng để lên thẳng cấp 9,false,"Với 66 máu và đội chưa ổn, chờ tới cấp 9 dễ mất 20–30 máu ở giai đoạn 4–5.",false
+th-reroll-cham,1,"Ở cấp 5, roll phần trên 50 mỗi vòng",true,Tướng 1 vàng ra nhiều nhất ở cấp thấp. Roll chậm giữ lãi tối đa và đều đặn tìm bản sao.,false
+th-reroll-cham,2,Lên cấp 7 cho đội mạnh hơn,false,"Cấp càng cao thì tướng 1 vàng càng hiếm trong cửa hàng, làm hỏng kế hoạch lên 3 sao.",false
+th-reroll-cham,3,Roll hết ngay bây giờ,false,"Đang thắng chuỗi, không cần vội. Roll hết thì mất lãi những vòng sau.",false
+th-ghep-som,1,"Ghép luôn, cho tướng đánh thường đang có cầm tạm",true,Đồ hoàn chỉnh từ sớm giúp thắng chuỗi. Khi có carry thật thì bán tướng tạm để lấy đồ về.,false
+th-ghep-som,2,Giữ mảnh tới khi có carry ở giai đoạn 4,false,"Mảnh đồ trên hàng chờ không làm gì suốt nhiều vòng, đổi lại là mất máu và mất chuỗi.",false
+th-ghep-som,3,Cho cả 2 mảnh vào tướng đỡ đòn,false,Đồ vật lý trên tướng đỡ đòn gần như phí; mỗi loại đồ có vai trò riêng.,false
+th-chia-do,1,"Dồn 3 món sát thương vào carry chính, 2 món đỡ đòn vào một tướng hàng đầu",true,Hiệu ứng đồ cộng dồn trên một tướng mạnh hơn rải đều; tướng đỡ đòn chính giữ hàng lâu hơn.,false
+th-chia-do,2,"Giữ nguyên, mỗi tướng một món cho đều",false,Rải đều làm không tướng nào thật sự mạnh.,false
+th-chia-do,3,Cho hết đồ vào tướng đỡ đòn để không thua,false,Đội không có sát thương thì đứng lâu cũng không thắng.,false
+th-loi-21,1,Lõi cho mảnh đồ,true,"Lõi chung dùng được cho mọi hướng, giữ lựa chọn mở cho tới 3-2.",false
+th-loi-21,2,Ấn của tộc hệ hiếm,false,Chọn trước một tộc hệ chưa có tướng nào là tự ép mình vào một hướng có thể không đến.,false
+th-loi-21,3,Lõi cho tướng 5 vàng,false,"Hiệu quả rất muộn, ở 2-1 không giúp giữ máu hay chuỗi.",false
+th-loi-42,1,Lõi tăng sức mạnh ngay,true,Ít máu thì cần mạnh ngay để sống qua giai đoạn 4–5.,false
+th-loi-42,2,Lõi lãi về sau,false,Với 32 máu bạn có thể không sống đủ lâu để hưởng phần lãi.,false
+th-loi-42,3,Lõi kinh nghiệm,false,Lên cấp không giúp gì nếu không còn vàng để roll ra tướng.,false
+th-doi-huong,1,"Chuyển sang một carry đánh thường khác bạn đang có hoặc mua được ngay, giữ nguyên đồ",true,Ba người tranh một carry thì ai cũng thiếu bản. Carry cùng kiểu đồ chỉ cần thay tướng; nhớ kiểm tra carry thay thế có cần mở khoá không.,false
+th-doi-huong,2,Roll hết để tranh Jinx trước,false,Số bản có hạn và hai người kia cũng đang tìm; roll mạnh ở cấp 7 cho tướng 4 vàng rất tốn mà vẫn có thể thiếu.,false
+th-doi-huong,3,"Giữ nguyên, mong người khác đổi",false,"Chờ người khác đổi là đặt cược; nếu không ai đổi, bạn về cuối bảng.",false
+th-reroll-tranh,1,"Giữ Qiyana 2 sao làm đội tạm, dần chuyển sang hướng khác dùng chung đồ",true,"Còn tối đa 14 bản chưa ai mua. Bạn cần thêm 6, người kia chỉ cần 1 là lên 3 sao và cũng roll cùng cấp: khả năng bạn mua kịp thấp, nhưng Qiyana 2 sao vẫn giữ máu được trong lúc chuyển.",false
+th-reroll-tranh,2,Roll hết 50 vàng ngay để giành trước,false,Phải tìm 6 trong 14 bản trong khi người kia cũng roll: dễ hết vàng mà vẫn không lên 3 sao.,false
+th-reroll-tranh,3,Bán hết Qiyana ngay vòng này,false,Bán bàn đang dùng làm mất máu vô ích; chuyển dần khi đã có tướng thay.,false
+th-sat-thu,1,"Dời Vayne vào trong một ô, đặt một tướng chịu đòn ở góc làm mồi",true,Sát thủ thường nhảy vào góc sau; mồi ở góc kéo họ khỏi carry.,false
+th-sat-thu,2,Giữ nguyên vị trí,false,"Vayne sẽ bị nhảy vào ngay đầu trận, mất phần lớn sát thương.",false
+th-sat-thu,3,Đưa Vayne lên hàng đầu,false,Carry đánh xa ở hàng đầu bị cả đội địch đánh.,false
+th-lan,1,"Giãn đội ra, không để nhiều tướng đứng sát nhau",true,Sát thương lan trúng nhiều tướng cùng lúc khi đứng cụm.,false
+th-lan,2,Dồn tất cả vào một góc,false,Càng dồn càng bị trúng nhiều.,false
+th-lan,3,Không cần đổi gì,false,Vị trí là cách rẻ nhất để thắng thêm một trận.,false
+th-all-in,1,Roll hết để mạnh nhất có thể,true,Còn 5 người và 28 máu: mỗi trận thua có thể là trận cuối. Ưu tiên giữ top 4.,false
+th-all-in,2,Lên cấp 9,false,Lên 9 tốn gần hết vàng mà chưa chắc ra tướng 5 vàng; dễ bị loại hạng 5.,false
+th-all-in,3,Giữ vàng cho lãi,false,Giai đoạn 5 với 28 máu thì lãi không còn ý nghĩa.,false
+th-tham-nhat,1,Lên cấp 9 thêm tướng 5 vàng để tranh hạng nhất,true,"Đã chắc top 3, máu nhiều hơn hẳn: đây là lúc tham để về nhất.",false
+th-tham-nhat,2,Giữ 60 vàng lấy lãi,false,"Ván sắp kết thúc, vàng giữ lại không đổi thành điểm.",false
+th-tham-nhat,3,Bán đội để làm lại,false,"Đội đang mạnh nhất sảnh, không có lý do làm lại.",false
+th-cho,1,Tướng mang mảnh Gậy,true,Mảnh đồ hoàn thiện được món cho carry đáng giá hơn một tướng không dùng tới.,false
+th-cho,2,Tướng 3 vàng 2 sao,false,Đẹp nhưng không thuộc đội và mảnh đồ không cần.,false
+th-cho,3,"Tướng nào cũng được, quan trọng là chạy nhanh",false,Băng chuyền là cơ hội chọn đúng mảnh đồ; chọn bừa là phí lượt.,false
+th-smeech,1,Đặt thêm một tướng rẻ (hoặc gắn Ấn) để chạm mốc 2 của một tộc hệ mới,true,Chỉ cần thêm một tộc hệ chạm mốc đầu; mở xong có thể bỏ ra.,false
+th-smeech,2,Roll tìm tướng 5 vàng,false,Tộc hệ độc nhất của tướng 5 vàng không được tính.,false
+th-smeech,3,Chờ lên cấp 10,false,"Điều kiện là số tộc hệ, không phải cấp; chờ cấp 10 rất tốn.",false
+th-ban-cho,1,"Bán tướng lẻ không dùng, giữ các cặp của đội chính",true,Tướng 1 sao bán được trả đúng giá; chỗ trống để nhận cặp mới.,false
+th-ban-cho,2,Bán các cặp để lấy vàng,false,Các cặp sắp lên 2 sao là sức mạnh rẻ nhất bạn có.,false
+th-ban-cho,3,"Giữ hết, không bán gì",false,Hàng chờ đầy thì không mua thêm được tướng cần.,false
+th-xem-lai,1,Tiêu vàng quá sớm ở giai đoạn 3 khi chưa cần,true,"12 vàng chỉ cho 1 lãi thay vì 5, và không đủ vàng roll ở 4-2. Với 70 máu và đội đang thắng, giữ vàng là hợp lý hơn. Nếu lúc đó máu thấp thì tiêu sớm lại có thể đúng.",false
+th-xem-lai,2,Cửa hàng xui,false,"Có thể có, nhưng không sửa được; vàng và cấp thì sửa được.",false
+th-xem-lai,3,Chọn sai đội,false,Đội nào cũng yếu khi thiếu vàng ở 4-1.,false
+th-chuoi-thang,1,"Có: còn 21 vẫn giữ mốc 20, và giữ chuỗi thắng",true,"Tiêu 3 từ 24 vẫn nhận 2 lãi. Nếu đang có 22 thì mua xong còn 19, mất 1 lãi; khi đó vẫn đáng nếu nó giữ được chuỗi thắng.",false
+th-chuoi-thang,2,"Không, không bao giờ tiêu vàng khi đang có lãi",false,"Ở đây mua không mất lãi nào, lại giúp giữ chuỗi.",false
+th-chuoi-thang,3,Roll thêm 10 vàng để tìm 2 sao khác,false,Xuống 11 vàng là mất 1 lãi và chuỗi đang ổn; tiêu vậy là quá tay.,false
+th-len-8,4,"Lên cấp 8, roll xuống khoảng 30 vàng rồi chờ thêm một vòng roll tiếp",false,"Không sai: máu còn 66 nên chia làm hai lần vẫn sống được. Nhưng đội đang chưa ổn, roll một lần dứt khoát thường lấy được 2 sao sớm hơn và giữ máu tốt hơn.",true
+th-chuoi-thua,4,"Giữ trên 10 vàng, chỉ mua tướng nếu ghép được cặp",false,"Chấp nhận được: vẫn giữ mốc lãi. Chỉ cần nhớ mục tiêu ở đây là chuỗi thua, đội mạnh lên một chút mà thắng lẻ một trận sẽ cắt chuỗi.",true
+th-sat-thu,4,Chuyển Vayne sang góc bên kia hàng cuối,false,"Đỡ hơn giữ nguyên, nhưng sát thủ nhảy vào góc nào cũng được. Không có tướng chịu đòn làm mồi thì Vayne vẫn bị bắt sớm.",true
+th-all-in,4,"Roll tới khi các tướng chính lên 2 sao, giữ lại khoảng 10 vàng",false,"Được: nếu đội đã ổn thì 10 vàng còn lại không đổi kết quả nhiều. Nhưng với 28 máu, đội còn yếu thì nên tiêu hết.",true
+th-doi-huong,4,"Gom Jinx thêm một vòng, xem cửa hàng ở 4-1 rồi mới quyết",false,Không hẳn sai: một vòng không mất nhiều. Nhưng ba người cùng tìm một tướng thì càng chờ càng ít bản; đổi sớm khi đồ vẫn dùng chung là rẻ nhất.,true
+th-truoc-roll,1,Bán các tướng lẻ không thuộc đội để trống hàng chờ,true,Hàng chờ đầy thì gặp tướng cần cũng không mua được.,false
+th-truoc-roll,2,Ghép 2 mảnh và đưa cho tướng sẽ giữ tới cuối,true,"Đồ ghép xong giúp thắng ngay vòng này, không phải chờ.",false
+th-truoc-roll,3,Định trước sẽ roll xuống còn bao nhiêu vàng,true,Có mốc dừng (ví dụ 10–20 vàng) thì không lỡ tay tiêu hết rồi không còn vàng cho vòng sau.,false
+th-truoc-roll,4,Bán tướng đang ra sân để có thêm vàng roll,false,"Đội yếu đi ngay vòng này, mất máu mà vàng thêm không nhiều.",false
+th-truoc-roll,5,Mua thêm kinh nghiệm cho gần cấp 9,false,Vừa lên 8 là lúc roll; mua dở cho cấp 9 chỉ bớt vàng roll.,false
+th-do-lech,1,Ghép mảnh kiếm và mảnh cung thành món cho carry đánh thường mới,true,Mảnh trên hàng chờ không làm gì; ghép đúng món cho carry mới là thêm sức mạnh ngay.,false
+th-do-lech,2,"Để món phép trên Annie, vẫn cho Annie ra sân",true,Món đã ghép không tự tháo ra được. Một tướng phép phụ cầm nó vẫn có ích hơn là bỏ ra hàng chờ.,false
+th-do-lech,3,Giữ hết mảnh trên hàng chờ tới khi đủ 3 món cùng lúc,false,Giữ mảnh nhiều vòng là bỏ phí sức mạnh trong lúc đang thua.,false
+th-do-lech,4,Bán Annie ngay để món phép nằm chờ trên hàng chờ,false,"Món phép sẽ nằm không, đội lại mất một tướng đang dùng.",false
+th-giu-chuoi,1,Mua kinh nghiệm lên cấp 6 nếu sau đó vẫn còn trên 30 vàng,true,"Thêm một ô tướng giúp giữ chuỗi, mà vẫn giữ mốc lãi 30.",false
+th-giu-chuoi,2,"Đặt tướng mạnh nhất lên sân, kể cả tướng không thuộc đội cuối",true,Thắng chuỗi đáng tiền; tướng tạm bán lại được về sau.,false
+th-giu-chuoi,3,Roll 20 vàng để đội mạnh hẳn,false,"Xuống 14 vàng là mất gần hết lãi, mà đội đang thắng sẵn.",false
+th-giu-chuoi,4,Cố tình thua để chuyển sang chuỗi thua,false,Đổi chuỗi thắng lấy chuỗi thua là mất máu và mất cả vàng chuỗi đang có.,false
+th-sap-loai,1,Roll hết vàng để đội mạnh nhất có thể,true,Một trận thua lớn nữa có thể bị loại; vàng giữ lại không cứu được.,false
+th-sap-loai,2,Đưa món đỡ đòn cho tướng hàng đầu ngay,true,Món đồ nằm trên hàng chờ không giúp gì trong trận.,false
+th-sap-loai,3,Xem đối thủ sắp gặp và xếp lại vị trí,true,Xếp lại là cách miễn phí để thắng thêm một trận.,false
+th-sap-loai,4,Giữ 20 vàng để có lãi,false,"Ở 16 máu, lãi chỉ có ý nghĩa nếu còn sống ở vòng sau.",false
+th-sap-loai,5,Đổi hẳn sang đội khác ngay vòng này,false,Đổi toàn bộ khi chưa có tướng và đồ là yếu đi ngay trận tới.,false
+th-sanh-dong,1,Chọn trước một hướng dự phòng dùng được đồ đang có,true,Có sẵn hướng đổi thì không phải quyết vội khi bị tranh.,false
+th-sanh-dong,2,Đếm sơ số bản carry đang nằm trên các bàn trước khi roll,true,Nhiều bản đã bị giữ thì roll tìm 3 sao rất tốn; biết trước để không đổ vàng vào chỗ khó.,false
+th-sanh-dong,3,Roll hết ngay để giành trước,false,Bốn người cùng roll thì bể cạn rất nhanh; người roll hết trước thường mất cả vàng lẫn lãi.,false
+th-sanh-dong,4,"Bỏ qua, người khác giữ tướng không ảnh hưởng tỉ lệ ra tướng",false,Mỗi bản người khác giữ là một bản bị rút khỏi bể chung.,false
+th-sau-thua,1,Lỗi chính: không xếp lại vị trí theo đối thủ,true,Lên cấp và roll đều đúng mốc; lỗi lặp lại là carry bị nhảy vào mà không đổi chỗ.,false
+th-sau-thua,2,"Việc thử ván sau: từ giai đoạn 4, xem bàn đối thủ trước mỗi trận",true,"Một việc cụ thể, làm được trong trận, đo được ở ván sau.",false
+th-sau-thua,3,Lỗi chính: lên cấp 8 quá sớm,false,Lên 8 ở 4-2 là đúng lịch của đội lên cấp 8.,false
+th-sau-thua,4,"Không cần ghi, hạng 7 là do sảnh mạnh",false,"Sảnh mạnh có thể có, nhưng không sửa được; vị trí thì sửa được.",false
+skills: @table(6) id,no=seq(1,1),name,lessons,task
+tien,Vàng và lên cấp,kinh-te len-cap,"Trước mỗi lần bấm roll hoặc mua kinh nghiệm, nói thầm: còn bao nhiêu vàng, có rơi xuống dưới mốc chục không, thiếu bao nhiêu kinh nghiệm."
+do,Trang bị,trang-bi van-dau,"Mỗi lần có 2 mảnh ghép được, quyết định ngay: ai cầm bây giờ, sau này chuyển cho ai. Không để mảnh nằm trên hàng chờ quá 2 vòng."
+loi,Chọn lõi,loi,"Lúc chọn lõi, tự trả lời: lõi này giúp gì trong 2 giao tranh tới, và còn giá trị không nếu phải đổi đội."
+sanh,Đọc sảnh và đổi hướng,doc-sanh doi-hinh,"Ở 3-2 và 4-1, xem bàn của cả 7 người, ghi ra ai đang giữ carry giống mình và hướng dự phòng của mình."
+vitri,Xếp vị trí,vi-tri,"Từ giai đoạn 4, trước mỗi trận xem bàn đối thủ sắp gặp và dời ít nhất một tướng, nói được lý do."
+cuoi,Máu và cuối trận,mau-cuoi,"Ghi máu ở 3-1, 4-1, 5-1. Dưới 40 máu thì dừng tham lãi, tiêu vàng để ổn định trước."

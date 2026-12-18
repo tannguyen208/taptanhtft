@@ -1,0 +1,234 @@
+shop_odds: @table(11) level=seq(1,1),c1,c2,c3,c4,c5
+100,0,0,0,0
+100,0,0,0,0
+75,25,0,0,0
+55,30,15,0,0
+45,33,20,2,0
+30,40,25,5,0
+16,30,43,10,1
+15,20,32,30,3
+10,17,25,33,15
+5,10,20,40,25
+1,2,12,50,35
+stage_damage: @table(8) stage=seq(1,1),base
+0
+2
+6
+7
+10
+12
+17
+150
+level_xp: @table(9) level=seq(2,1),xp
+2
+2
+6
+10
+20
+36
+60
+68
+68
+rounds: @table(53) id,kind,aug
+1-1,encounter,false
+1-2,pve,false
+1-3,pve,false
+1-4,pve,false
+2-1,pvp,true
+2-2,pvp,false
+2-3,pvp,false
+2-4,carousel,false
+2-5,pvp,false
+2-6,pvp,false
+2-7,pve,false
+3-1,pvp,false
+3-2,pvp,true
+3-3,pvp,false
+3-4,carousel,false
+3-5,pvp,false
+3-6,pvp,false
+3-7,pve,false
+4-1,pvp,false
+4-2,pvp,true
+4-3,pvp,false
+4-4,carousel,false
+4-5,pvp,false
+4-6,pvp,false
+4-7,pve,false
+5-1,pvp,false
+5-2,pvp,false
+5-3,pvp,false
+5-4,carousel,false
+5-5,pvp,false
+5-6,pvp,false
+5-7,boss,false
+6-1,pvp,false
+6-2,pvp,false
+6-3,pvp,false
+6-4,carousel,false
+6-5,pvp,false
+6-6,pvp,false
+6-7,boss,false
+7-1,pvp,false
+7-2,pvp,false
+7-3,pvp,false
+7-4,carousel,false
+7-5,pvp,false
+7-6,pvp,false
+7-7,boss,false
+8-1,pvp,false
+8-2,pvp,false
+8-3,pvp,false
+8-4,carousel,false
+8-5,pvp,false
+8-6,pvp,false
+8-7,boss,false
+td_levels: @table(3) level,kill,win,true_pct
+"3",2,15,18
+"5",4,20,30
+Kim Cương,10,30,67
+td_side_b:
+  lose: 22
+  per_streak: 4
+  win_keep: 90
+  win_keep_prismatic: 100
+td_tiers: @table(12) min,value
+0,1
+30,2
+60,5
+100,8
+150,12
+225,18
+300,26
+400,40
+500,65
+600,100
+800,200
+1000,500
+td_rewards: @table(42) min,slot,text
+0,1,Nam Châm Ma Thuật (gỡ đồ)
+0,2,Búa Rèn
+30,1,2 vàng
+30,2,1 tướng 2 vàng
+30,3,Qiyana
+60,1,1 tướng 2 vàng + 1 tướng 3 vàng
+60,2,5 vàng
+60,3,Máy Sao Chép Tướng Cỡ Nhỏ
+100,1,1 mảnh đồ
+100,2,9 vàng
+100,3,3 tướng 3 vàng
+100,4,2 tướng 3 vàng True Damage + 3 vàng
+150,1,2 tướng 3 vàng + 6 vàng
+150,2,Máy Sao Chép Tướng Cỡ Nhỏ + 5 vàng
+150,3,1 mảnh đồ + 4 vàng
+150,4,Qiyana + Ekko + 1 mảnh đồ
+225,1,1 Ấn ngẫu nhiên + 2 vàng
+225,2,1 tướng 4 vàng + 1 mảnh đồ + 4 vàng
+225,3,2 mảnh đồ
+225,4,1 mảnh đồ + 12 vàng
+300,1,2 mảnh đồ + 10 vàng
+300,2,2 tướng 4 vàng + 1 mảnh đồ + ít vàng
+300,3,1 đồ hoàn chỉnh + Búa Rèn + 10 vàng
+300,4,Ấn True Damage + 1 mảnh đồ + 2 vàng
+400,1,4 mảnh đồ + 8 vàng
+400,2,2 tướng 4 vàng + Rương May Mắn + 1 đồ hoàn chỉnh
+400,3,Xẻng Vàng + Chảo Vàng + 15 vàng
+400,4,2 tướng 5 vàng + Ấn True Damage + 2 mảnh đồ
+400,5,1 Tạo tác + 1 đồ hoàn chỉnh + 4 vàng
+500,1,55 vàng + Rương Ánh Sáng May Mắn
+500,2,Vương Miện Chiến Thuật + Rương Ánh Sáng May Mắn + 10 vàng
+500,3,2 tướng 5 vàng + 1 đồ Ánh Sáng + Rương Ánh Sáng May Mắn + Búa Rèn
+500,4,2 gói đồ hoàn chỉnh + Rương Ánh Sáng May Mắn + 8 vàng
+600,1,Vương Miện Chiến Thuật + 2 rương May Mắn (thường và Ánh Sáng) + Nam Châm + 25 vàng
+600,2,1 tướng 5 vàng 2 sao + 3 đồ hoàn chỉnh + Rương Ánh Sáng May Mắn + Nam Châm + 10 vàng
+600,3,Yasuo + Yone + Bàn Tay Công Lý + Sterak Ánh Sáng + Áo Choàng Thủy Ngân + 2 Nam Châm + 20 vàng
+600,4,Akali True Damage + Vô Cực Kiếm Ánh Sáng + 2 gói đồ hoàn chỉnh + Nam Châm + 30 vàng
+800,1,Nunu & Willump + Găng Đấu Sĩ + Bùa Thăng Hoa + 2 Vương Miện + 2 Rương Ánh Sáng May Mắn + 50 vàng
+800,2,1 tướng 5 vàng 2 sao + 5 đồ Ánh Sáng + Nam Châm Hoàng Kim + 5 Nam Châm + 30 vàng
+800,3,Vi + Akali True Damage + 3 đồ Ánh Sáng + Vương Miện Chiến Thuật + 45 vàng
+1000,1,100 vàng + 8 Máy Sao Chép Tướng + 3 đồ Ánh Sáng + 1 đồ Linh Thú
+1000,2,1 tướng 5 vàng hoặc tướng mở khoá (19 lựa chọn) + 1 đồ Linh Thú + Bùa Xanh Ánh Sáng
+encounters: @table(25) champ,name,rate,text,tip
+yuumi,Biệt Đội Trinh Sát,6,Thêm 1 lượt đổi lõi cho cả trận.,"Dùng lượt đổi để săn lõi hợp đội đang có, đừng dùng sớm ở 2-1 nếu chưa rõ hướng."
+mel,Gala Hoàng Kim,6,Cả ba lần chọn lõi đều là lõi vàng.,"Lõi vàng nhiều lựa chọn kinh tế; cả sảnh mạnh đều, nên chơi chắc máu."
+malzahar,Khúc Cao Trào Nâng Cấp,6,"Lõi lần lượt là bạc, vàng rồi kim cương.",""
+janna,Lên Cấp Tiết Kiệm,6,Mỗi cấp cần ít hơn 2 XP.,Lên cấp rẻ hơn: lối lên cấp 8–9 nhanh được lợi nhất.
+illaoi,Gói Đăng Ký Vàng,4.5,Đầu mỗi giai đoạn cả sảnh nhận cùng một lượng vàng ngẫu nhiên.,""
+teemo,Gói Đổi Lại,4.5,Đầu mỗi giai đoạn được roll shop miễn phí.,Có thêm roll miễn phí mỗi giai đoạn: hợp đội reroll.
+ekko,Gói Trang Bị Hoàn Chỉnh,4.5,Vào trận có sẵn một gói đồ hoàn chỉnh để chọn.,""
+jinx,Gói Trang Bị Thành Phần,4.5,Vào trận có sẵn 2 gói mảnh đồ.,""
+rell,Kết Thúc Hoàng Kim,4.5,Lần chọn lõi cuối là lõi vàng.,""
+ahri,Khúc Dạo Hoàng Kim,4.5,Lần chọn lõi đầu là lõi vàng.,""
+alune,Lò Rèn Trang Bị,4.5,Vòng 3-3: mọi người nhận 2 đồ hoàn chỉnh ngẫu nhiên và 2 Búa Rèn.,"Đồ đến muộn ở 3-3, giữ chỗ cho carry thay vì ép ghép sớm."
+gwen,Món Quà Từ Gwen,4.5,Sau 2 lượt đi chợ đầu: thêm 1 mảnh đồ và 1 vật phẩm tháo được đồ hoàn chỉnh.,""
+"",Tiệc Cua,4.5,"Vòng quái thành vòng cua, hạ cua được thêm thưởng.",""
+qiyana,Khởi Đầu Với Tướng 2 Vàng,3.8,Vào trận có 1 tướng 2 vàng ngẫu nhiên.,""
+seraphine,Khởi Đầu Với Tướng 3 Vàng,3.8,Vào trận có 1 tướng 3 vàng ngẫu nhiên.,""
+kobuko,Nâng Cấp Khởi Điểm,3.8,Tướng khởi đầu đã là 2 sao.,""
+smeech,Bộ Sưu Tập Ấn,3,Vào trận có 3 Ấn ngẫu nhiên.,""
+braum,Đổi Nhịp,3,Còn 40 máu thì nhận một quả cầu thưởng lớn.,""
+nunuwillump,Kết Thúc Tối Thượng,3,Lần chọn lõi cuối là lõi kim cương.,""
+akalikda,Mở Đầu Với Nâng Cấp Kim Cương,3,Lần chọn lõi đầu là lõi kim cương.,""
+leesin,Sức Hút Tinh Tú,3,"Nhận 1 tướng 5 vàng kèm đồ, nhưng chỉ đưa lên sân được từ vòng 4-6.",Xếp đội có tộc hệ hợp với tướng 5 vàng nhận được để 4-6 thả vào là chạy.
+rakan,Tiệc Kim Cương,3,Cả ba lần chọn lõi đều là lõi kim cương.,""
+drmundo,Kho Báu May Mắn,2.3,Vòng 3-5: mọi người nhận 1 Rương Ánh Sáng May Mắn.,""
+sona,Nhạc Hội Muôn Màu,2.3,"Toàn lõi kim cương, vào trận có 3 tướng 1 vàng khác nhau.",""
+xayah,Siêu Sao,1.5,"Sau mỗi 3 vòng giao tranh, nhận thêm 1 bản của tướng khởi đầu. Tính cả vòng không gặp người chơi.",Cân nhắc chơi đội quanh tướng khởi đầu nếu đồ và cửa hàng phù hợp.
+econ: @table(8) key,v,text
+base,5,vàng cơ bản mỗi vòng (từ giai đoạn 2)
+win,1,thắng trận người chơi
+int_step,10,mỗi bao nhiêu vàng đang giữ được 1 lãi
+int_max,5,lãi tối đa mỗi vòng
+xp_gold,4,giá mua kinh nghiệm
+xp_buy,4,kinh nghiệm mỗi lần mua
+xp_round,2,kinh nghiệm tự nhận mỗi vòng
+reroll,2,giá đổi cửa hàng
+streak_gold: @table(3) min,gold=seq(1,1)
+3
+5
+6
+patch_fix: @table(44) date prefix="2026-12-",kind,name,what,old,now
+"08",trait,Pentakill,SMCK và SMPT theo mốc,15 / 30 / 35%,15 / 35 / 40%
+"08",trait,Illbeats,Số Decibel theo mốc,10 / 15 / 18,10 / 16 / 18
+"08",trait,Illbeats,Thưởng tăng cường mốc 4,65%,50%
+"08",trait,Ionic Spark,SMCK/SMPT mốc 5,22%,25%
+"08",trait,K/DA,Giảm năng lượng ở bậc 3 sao,10%,8%
+"08",champ,Kai'Sa,Sát thương kỹ năng (theo SMCK),33 / 50 / 80,35 / 53 / 85
+"08",champ,Garen,Lá chắn Synthwave,50% trong 6 giây,40% trong 4 giây
+"08",champ,Vayne,Giảm sát thương,50%,40%
+"08",champ,Wukong,Hồi máu (theo SMPT),375 / 450,400 / 500
+"08",champ,Yone,Sát thương nhát cuối,200 / 300,235 / 350
+"08",champ,Yone,Xuyên giáp khi nghiêng Heartsteel,25%,30%
+"08",champ,Akali True Damage,Sát thương đơn mục tiêu (theo SMPT),520 / 780,550 / 835
+"08",champ,Akali True Damage,Chống chịu trong lúc dùng chiêu,25%,30%
+"08",champ,Aphelios,Năng lượng,40 / 180,50 / 180
+"08",champ,Aphelios,Sát thương vòng xoáy (theo SMCK),8 / 12,9 / 14
+"08",champ,Gwen,Sát thương kỹ năng tách (theo SMPT),830 / 1300,870 / 1375
+"08",champ,Lee Sin,Máu,"1200","1300"
+"08",champ,Lee Sin,Sát thương cơ bản (theo SMCK),175 / 280,200 / 320
+"08",champ,Lee Sin,Sát thương cú thứ 3,250% cơ bản,225% cơ bản
+"08",champ,Mordekaiser,Máu,"1200","1250"
+"08",champ,Mordekaiser,Sát thương nện (theo SMPT),300 / 480,315 / 500
+"08",champ,Smeech,Sát thương diện rộng (theo SMCK),315 / 475,225 / 350
+"08",champ,Smeech,Sát thương đơn mục tiêu (theo SMCK),215 / 325,200 / 300
+"08",champ,Twisted Fate,Thưởng tứ quý,"2 tướng 4 vàng, 8 vàng","1 tướng 4 vàng + 1 tướng 3 vàng, 6 vàng"
+"08",champ,Zeri,Xuyên giáp kỹ năng,40%,35%
+"08",champ,Illaoi,Danh Vọng gốc mỗi lần thi triển,"2","3"
+"08",champ,Illaoi,Danh Vọng cần cho Đĩa Bạch Kim,"185","175"
+"08",item,Đại Bác Hải Tặc,Xác suất rơi vàng khi hành quyết tướng,33%,25%
+"02",champ,Seraphine,Sát thương kỹ năng 3 sao (theo SMPT),"1240","1160"
+"02",champ,Ahri,Sát thương lửa hồ ly (theo SMPT),28 / 42,27 / 40
+"02",champ,Kayle,Sát thương thêm mỗi thanh kiếm (theo SMPT),42 / 63,45 / 68
+"02",champ,Yone,Sát thương mục tiêu chính,185 / 280,200 / 300
+"02",champ,Sona,Hồi năng lượng mỗi 3 (K/DA) / tổng năng lượng,30 / 220,22 / 240
+"16",champ,Kayle,Thời lượng kỹ năng,4 giây,"4,5 giây"
+"16",champ,Aphelios,SMCK cơ bản,"60","65"
+"16",champ,Ziggs,Sát thương trên đòn đánh (theo SMPT),37 / 56 / 84,33 / 50 / 75
+"16",champ,Jax,Sát thương laser EDM (theo SMPT),50 / 75 / 115,42 / 63 / 100
+"16",champ,Jinx,Hệ số SMCK mỗi tên lửa,43 / 65,45 / 68
+"16",champ,Thresh,Hồi máu ban đầu (theo SMPT),320 / 440,340 / 475
+"16",trait,Jazz,Mốc 4,Cùng hệ số cho cả đội,Tướng Jazz nhận thêm 50% hiệu ứng
+"16",trait,Pháp Sư,SMPT mốc 6 (đội / Pháp Sư),30% / 75%,35% / 80%
+"16",trait,Hitmaker,SMCK thêm ở mốc 4,40%,45%
+"18",champ,Annie,Lá chắn theo SMPT,325 / 375 / 525,300 / 350 / 475
+"18",champ,Jax,Sát thương đòn cường hóa theo SMPT,200 / 300 / 480,190 / 285 / 450

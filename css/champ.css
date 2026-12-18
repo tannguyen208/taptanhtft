@@ -1,0 +1,33 @@
+/* tướng mở khoá (huy hiệu ổ khoá) và thẻ xem nhanh khi rê chuột */
+.lkb{position:absolute;top:-5px;left:-5px;z-index:2;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:#2a1a4a;border:1.5px solid #c9a6ff;color:#e6d6ff;box-shadow:0 1px 4px rgba(0,0,0,.6);pointer-events:auto}
+.lkb svg{width:11px;height:11px}
+.ctip{position:fixed;z-index:1000;width:320px;max-width:calc(100vw - 16px);padding:12px 14px;background:linear-gradient(180deg,#132743,#0b1a2e);border:1px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.6);font-size:13px;line-height:1.45;color:var(--ink);pointer-events:none}
+.ctip header{display:flex;gap:10px;align-items:center}.ctip header b{display:block;font:700 17px/1.2 var(--disp);color:var(--gold2)}
+.ctip header span{color:var(--mute);font-size:12.5px}.ctip header .cst{font-size:13px}
+.ct-tr{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 10px}.ct-tr li{display:flex;align-items:center;gap:4px;font-size:12.5px}
+.ct-st{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin:10px 0 0;padding:8px 0;border-block:1px solid var(--line)}
+.ct-st .w{grid-column:1/-1}.ct-st div{display:flex;justify-content:space-between;gap:6px}.ct-st dt{color:var(--mute)}.ct-st dd{margin:0;font-weight:600;text-align:right}
+.ct-ab{margin:8px 0 0;color:var(--mute)}.ct-ab b{color:var(--gold)}
+.ct-ul{display:flex;gap:8px;margin:8px 0 0;padding:8px;background:rgba(201,166,255,.1);border:1px solid rgba(201,166,255,.4);color:#e6d6ff}
+.ct-ul svg{flex:none;width:14px;height:14px;margin-top:2px}.ct-ul b{color:#fff}
+
+/* ---------- CHỮ NGẮN KHÔNG XUỐNG DÒNG ----------
+   Nhãn, nút, thẻ, tiêu đề bảng và tên dưới ảnh luôn nằm trên một dòng.
+   Ô chứa tên tự giãn theo chữ (min-width thay cho width); chỗ bị giới hạn bề ngang thì cắt "…", rê chuột/chạm để xem đủ. */
+.chip,.btn,.xtag,.ty,.slot2,.gp-tabs button,.gp-tabs button small,.seg span,.tb-n,.who-u,.rollt span,.steps span,
+.hl-nav .chip,.ulk-cs a,.coach-h a,.res dt,dt small,.tsum span,.gp-rs b,.gp-rs small,.gp-rg,
+.dg-l,.nk-p,.coach small,.dg-conf span,th small,.abl em,.tb-tl li span,.gp-lv,.nw{white-space:nowrap}
+/* ô bảng: chữ ngắn (≤ 18 ký tự) được JS gắn .nw; bảng rộng hơn khung thì JS bọc trong .scroll để cuộn ngang */
+.hq-o .chip{white-space:normal}/* lựa chọn trả lời là câu dài, giữ xuống dòng */
+/* tên dưới ảnh: ô giãn theo tên */
+.u,.mates a,.irow a,.tb-cu,.gp-ag a,.rpt{width:auto;white-space:nowrap}
+.u{min-width:54px}.mates a{min-width:56px}.irow a{min-width:76px}.ibuild .irow a{width:auto;min-width:68px}.tb-cu{min-width:64px}.gp-ag a{min-width:84px}.rpt{min-width:96px}
+/* chỗ bị chặn bề ngang (lưới, cột cố định): một dòng, cắt "…" */
+.cc b,.itiles a span,.bar .bn b,.su b,.su small,.rpn,.fld>span,.gp-u small,.gp-alt a b,.nk-it header span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;min-width:0}
+.bar .bn b{overflow-wrap:normal}
+.itiles{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
+.cgrid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
+.fld>span{display:block}
+.su>span{min-width:0}
+@media(max-width:560px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.itiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.res dd small{display:block;margin:2px 0 0}/* ghi chú dưới số kết quả: dòng riêng, không đẩy số */
