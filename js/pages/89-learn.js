@@ -47,6 +47,7 @@ function pgLearn(arg){
  const byRank=window.META.R.map(r=>({r,l:LN.L.filter(x=>x.rank===r.id)})).filter(x=>x.l.length);
  return `${head('Học ĐTCL từ đầu',`${LN.L.length} bài theo thứ tự, từ cách một ván diễn ra tới đọc sảnh và tự xem lại sau trận. Mỗi bài có phần vì sao, cách làm, lỗi hay gặp, bài tập cho ván tới và câu hỏi tự kiểm tra. Tiến độ lưu trên máy bạn.`)}
  ${coachBox()}
+ <a class="hl-cta" href="phong-tap/"><b>Phòng tập Quyết định</b><small>12 bài từ đọc shop đến đổi carry. Chọn nước đi, chơi tiếp rồi thử lại khi một dữ kiện thay đổi.</small></a>
  <div class="hl-prog"><div><b>${done}/${LN.L.length}</b> bài đã học · <b>${qOk()}/${qTotal()}</b> câu trả lời đúng</div><i style="--w:${pct}%"></i>${done?'<button class="chip" id="hl-reset">Học lại từ đầu</button>':''}</div>
  ${byRank.map(({r,l})=>`<h3 class="gx-h hl-rk" style="--c:${r.c}"><span>${esc(r.n)}</span></h3><div class="hl-list">${l.map(x=>`<a class="hl-card${HS.done.includes(x.id)?' done':''}" href="#hoc/${x.id}"><span class="hl-no">${x.no}</span><span><b>${esc(x.t)}</b><small>${esc(x.sum)}</small></span></a>`).join('')}</div>`).join('')}
  <a class="hl-cta" href="#hoc/tinh-huong"><b>Luyện ${LN.CS.length} tình huống thật trong ván</b><small>Cho sẵn giai đoạn, cấp, vàng, máu, chuỗi và đội; bạn chọn cách xử lý rồi xem vì sao đúng sai. Đã làm ${Object.keys(HS.cs||{}).length}/${LN.CS.length}, đúng ${Object.values(HS.cs||{}).filter(Boolean).length}.</small></a>
